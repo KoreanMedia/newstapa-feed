@@ -4,9 +4,17 @@
         <title>뉴스타파 ─ 뉴스 ─ 사법정의</title>
         <link>undefined</link>
         <description>undefined</description>
-        <lastBuildDate>Mon, 30 Nov 2026 03:59:45 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 15:10:25 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[대법원, 한덕수 ‘계엄 전 행위’에 무죄 취지... 가장 무거운 혐의가 흔들렸다]]></title>
+            <link>http://newstapa.org/article/bO5mh</link>
+            <guid>http://newstapa.org/article/bO5mh</guid>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[대법원, 한덕수 ‘계엄 전 행위’에 무죄 취지... 가장 무거운 혐의가 흔들렸다]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/11/30152848-0698-BDBC-E2BF-2G7QS8G0SBC75FTURDWW.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑮ ‘창고’에 불려간 공범, 146번 온 참고인, 검사의 전화]]></title>
             <link>http://newstapa.org/article/Aq3oo</link>
@@ -126,14 +134,6 @@
             <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[공수처, 법원 판단 무시하고 '한동훈 수사 방해'·'판사 사찰' 윤석열에 면죄부]]></content:encoded>
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/11/03145529-5A4A-2EF5-9E05-T8VAVIADCDWUEBY6SB2C.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[“조우형은 박영수 영향력을 보고 찾아왔다”... <뉴스타파 v. 윤석열> 27차 공판]]></title>
-            <link>http://newstapa.org/article/sL54V</link>
-            <guid>http://newstapa.org/article/sL54V</guid>
-            <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[“조우형은 박영수 영향력을 보고 찾아왔다”... &lt;뉴스타파 v. 윤석열&gt; 27차 공판]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/11/03135536-3881-28BD-D1C7-MX4MPU14ENMHS1Z9UA5K.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
