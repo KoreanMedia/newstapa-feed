@@ -4,9 +4,17 @@
         <title>뉴스타파 ─ 뉴스 ─ 공직감시</title>
         <link>undefined</link>
         <description>undefined</description>
-        <lastBuildDate>Wed, 02 Dec 2026 04:03:41 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 04:40:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[<벨트검사의 배신④> 성범죄 전문 벨트검사, 가출 아동 성범죄자 변호]]></title>
+            <link>http://newstapa.org/article/g01Q7</link>
+            <guid>http://newstapa.org/article/g01Q7</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[&lt;벨트검사의 배신④&gt; 성범죄 전문 벨트검사, 가출 아동 성범죄자 변호]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/02155141-BDD6-5BEA-CE12-QCH0IW3A2NWE8IRC5SQQ.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[[난중칼럼] 법관대표회의는 사법파동에서 무엇을 배웠나]]></title>
             <link>http://newstapa.org/article/2WlHD</link>
@@ -126,14 +134,6 @@
             <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[검찰 불법 행위 밝히자는데 저주 퍼붓는 주류 매체들]]></content:encoded>
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/11/13170201-B76F-98AB-CD4F-18VKJ3RZ6DHO2YJP9KJS.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA['검찰범죄' 특검이 밝혀야 할 50가지 의혹(번외편) 막는 자가 범인이다]]></title>
-            <link>http://newstapa.org/article/wtcZl</link>
-            <guid>http://newstapa.org/article/wtcZl</guid>
-            <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA['검찰범죄' 특검이 밝혀야 할 50가지 의혹(번외편) 막는 자가 범인이다]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/11/13152650-4C68-5B30-0C70-2AE5LY2UEYVGHFWGKONI.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>

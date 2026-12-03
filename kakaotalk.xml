@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://pf.kakao.com/_xkxkxjXl/posts</id>
     <title>뉴스타파 ─ 카카오톡 채널</title>
-    <updated>2026-12-02T04:03:41.662Z</updated>
+    <updated>2026-12-03T04:40:36.685Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://pf.kakao.com/cdn/rocket/channel-home-web/production/750ace3/assets/favicon-CmO6ClOa.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[〈벨트검사의 배신④〉 성범죄 전문 벨트검사, 가출 아동 성범죄자 변호]]></title>
+        <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115451418</id>
+        <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115451418"/>
+        <updated>2026-12-03T04:40:26.731Z</updated>
+        <content type="html"><![CDATA[성범죄 수사 분야 공인전문검사 ‘블루벨트’ 출신 전관 변호사가 퇴직 후 1년 남짓 만에 13세 아동 성범죄 사건의 변호인으로 나선 사실이 뉴스타파 취재 결과 확인됐습니다.  <br><br>처단형 범위가 3년에서 45년에 이르는 중범죄 혐의에도 불구하고, 피고인은 반성문과 처벌불원서, 합의 등을 내고 1심에서 징역 3년에 집행유예 5년으로 풀려났습니다. 무슨 이유에선지 검찰도 항소하지 않아, 형이 그대로 확정됐습니다.  <br><br>공적 지원을 받아 쌓은 수사 전문성이 퇴직 후 고액 수임료와 피고인 방어에 쓰이는 현실, 과연 법조 윤리와 형사 사법 체계에 문제는 없는 걸까요? <br><br>기획보도 &lt;벨트검사의 배신&gt; 네 번째 편에서 그 구조적 문제와 해법을 짚어봅니다.<br><br>🎬 더 자세한 내용을 영상에서 확인하세요 : <span class="link_url">https://youtu.be/65phBlBHpJY</span><br>📰 기사 보러가기 : <span class="link_url">https://newstapa.org/article/g01Q7</span>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[전국법관대표회의가 간과한 조희대 대법원의 헌법상 책무]]></title>
         <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115445166</id>
@@ -137,12 +144,5 @@
         <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115349092"/>
         <updated>2026-11-24T20:00:59.561Z</updated>
         <content type="html"><![CDATA[각종 의혹을 받아온 김병기 의원(무소속·서울 동작갑)에 대한 경찰 수사가 마무리됐습니다. 무려 1년 2개월 만입니다. 경찰은 김 의원을 특가법상 뇌물, 뇌물수수, 업무방해 등 혐의로 불구속 송치했습니다. <br><br>이번 경찰 수사는 뉴스타파의 보도로 촉발됐습니다. 경찰이 송치한 혐의 7개 가운데 4개가 뉴스타파의 보도를 통해 제기된 내용입니다.  김 의원의 배우자와 차남도 송치됐습니다. <br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/YKhwz</span>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA['인천항의 봉이 김선달' 불법전대 통로 만들어준 인천항만공사... '이면계약'까지 체결]]></title>
-        <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115348762</id>
-        <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115348762"/>
-        <updated>2026-11-24T20:00:59.566Z</updated>
-        <content type="html"><![CDATA[뉴스타파가 연속 보도하고 있는 ‘인천항의 봉이 김선달’과 관련해 관리 주체인 인천항만공사가 입주 기업들의 불법 전대를 사실상 허용해 줬다는 증거가 새롭게 드러났습니다. <br><br>뉴스타파가 입수한 내부 문건에 따르면, 사업 초기 인천항만공사는 당초 계약서에 있던 '전대 금지' 문구를 삭제했습니다. 또 입주 기업들의 대출 편의를 이유로 부지를 '쪼개기 등기'하도록 허용했습니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/0ErN5</span>]]></content>
     </entry>
 </feed>
