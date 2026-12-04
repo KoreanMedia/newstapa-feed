@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://pf.kakao.com/_xkxkxjXl/posts</id>
     <title>뉴스타파 ─ 카카오톡 채널</title>
-    <updated>2026-12-04T05:47:39.527Z</updated>
+    <updated>2026-12-04T14:27:41.642Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://pf.kakao.com/cdn/rocket/channel-home-web/production/750ace3/assets/favicon-CmO6ClOa.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[권익현 부안군수, 뉴스타파 인터뷰 발언으로 재판행... ‘허위사실 공표’ 혐의]]></title>
+        <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115482106</id>
+        <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115482106"/>
+        <updated>2026-12-04T14:27:32.076Z</updated>
+        <content type="html"><![CDATA[권익현 부안군수가 지난 6.3지방선거를 앞두고 뉴스타파와의 통화에서 한 발언으로 재판에 넘겨졌습니다.<br><br>당시 권 군수는 민간 신축공사에 개입했다는 의혹에 대해, 취재진에게 자신은 공사비 견적을 낮추라는 말을 한 적이 없다고 답했는데요.<br><br>공소청은 이 해명이 거짓이라고 판단해 권 군수를 허위사실 공표 혐의로 불구속 기소했습니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/JLETp</span>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[<2026 KINN 리포트: 독립언론, 함께 홀로서기> 출간 안내]]></title>
         <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115468629</id>
@@ -137,12 +144,5 @@
         <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115367478"/>
         <updated>2026-11-26T04:54:40.106Z</updated>
         <content type="html"><![CDATA[YTN 민영화 과정에 정권 차원의 부당한 개입이 있었던 게 아니냐는 의혹이 일고 있는 가운데 윤석열 대선캠프에서 네트워크본부장을 지낸 오을섭 씨가 유진그룹의 YTN 인수 과정에 관여했다는 구체적인 증언이 나왔습니다. 오 씨가 유진그룹의 부탁을 받고 공기업의 YTN 지분 매각을 추진했으며, 통일교의 YTN 인수를 돕던 건진법사 전성배 씨에게도 인수 과정에서 손을 떼달라고 요청했다는 내용입니다. 뉴스타파는 이 증언이 사실인지 추적했습니다.<br><br>🎬 더 자세한 내용을 영상에서 확인하세요 : <span class="link_url">https://youtu.be/NTKMtqK6XbY</span><br>📰 기사 보러가기 : <span class="link_url">https://newstapa.org/article/hNFZe</span>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[국정원 자료 제공 숨긴 카이스트 연구진 "논문 출처 수정하겠다"]]></title>
-        <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115362168</id>
-        <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115362168"/>
-        <updated>2026-11-25T13:58:53.965Z</updated>
-        <content type="html"><![CDATA[앞서 뉴스타파는 "네이버에서 외국 연계 의심 계정 약 2만 4천 개를 찾아냈다"는 카이스트 논문이 국정원의 연구용역과 자료제공에서 출발했다고 보도했습니다.<br><br>논문에는 계정의 출처가 국정원이 아닌 "전략연에 공개된 계정"이라고 나와있었습니다.<br><br>카이스트 연구진은 뉴스타파 보도 직후, 국정원을 출처로 밝히지 않은 것은 비밀유지계약 때문이라고 반론했습니다.<br><br>그러면서 논문 출처를 "기관 간 비밀유지계약에 따라 제공된 시드를 활용했다"는 내용으로 수정하겠다고 밝혔습니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/4-KoY</span>]]></content>
     </entry>
 </feed>
