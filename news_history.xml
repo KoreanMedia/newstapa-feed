@@ -4,9 +4,17 @@
         <title>뉴스타파 ─ 뉴스 ─ 역사</title>
         <link>undefined</link>
         <description>undefined</description>
-        <lastBuildDate>Thu, 03 Dec 2026 04:40:36 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 05:47:39 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[[12.3 내란 2년] 내란 피고인 56명, 형 확정은 0명]]></title>
+            <link>http://newstapa.org/article/a8Ow4</link>
+            <guid>http://newstapa.org/article/a8Ow4</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[[12.3 내란 2년] 내란 피고인 56명, 형 확정은 0명]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/03163330-EBAF-0D1C-FB5E-6MV64S25YCQA1UAMOEVU.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[[목격자들] 1948, 사라진 병사들②: 동포의 학살을 거부한다]]></title>
             <link>http://newstapa.org/article/vkMEl</link>
@@ -126,14 +134,6 @@
             <pubDate>Tue, 18 Nov 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[얼굴, 얼굴들]]></content:encoded>
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2025/11/18135941-2C63-0F16-0E4A-LY4BCOA9A4HM44TU1VY3.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[[반론보도]「'일제 미화' 검정교과서 제작 문건 입수... 대한교조 참여 확인」기사 등 관련]]></title>
-            <link>http://newstapa.org/article/jeELo</link>
-            <guid>http://newstapa.org/article/jeELo</guid>
-            <pubDate>Fri, 24 Oct 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[[반론보도]「'일제 미화' 검정교과서 제작 문건 입수... 대한교조 참여 확인」기사 등 관련]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2025/10/24145805-2FA8-CA57-7112-7WRQ43SA6WU01378GJPS.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
