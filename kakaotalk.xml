@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://pf.kakao.com/_xkxkxjXl/posts</id>
     <title>뉴스타파 ─ 카카오톡 채널</title>
-    <updated>2026-12-07T03:03:29.198Z</updated>
+    <updated>2026-12-07T14:50:57.782Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
-    <icon>https://pf.kakao.com/cdn/rocket/channel-home-web/production/750ace3/assets/favicon-CmO6ClOa.ico</icon>
+    <icon>https://pf.kakao.com/cdn/rocket/channel-home-web/production/61960d3/assets/favicon-CmO6ClOa.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[공정위, 신세계면세점 ‘일감 몰아주기’ 의혹 조사 착수]]></title>
+        <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115507812</id>
+        <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115507812"/>
+        <updated>2026-12-07T14:50:48.795Z</updated>
+        <content type="html"><![CDATA[공정거래위원회가 7일 신세계면세점에 대한 현장조사에 착수했습니다. 뉴스타파가 친인척 여행사과의 부당 내부 거래 의혹을 보도한 지 두달 여 만입니다. 지난 10월 서울국세청 조사4국의 특별 세무조사에 이어 공정위 현장조사까지, 신세계면세점에 대한 전방위적인 조사가 시작됐습니다.<br><br>뉴스타파 취재 결과, 공정위는 7일 오전 서울 명동 신세계면세점 본사에 서울지방사무소 조사관들을 투입해 현장조사에 들어갔습니다. 이번 조사는 뉴스타파 보도로 시작된, 신세계면세점의 부당 내부 거래 의혹을 살펴보기 위한 조치입니다. <br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/E4glK</span>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[권익현 부안군수, 뉴스타파 인터뷰 발언으로 재판행... ‘허위사실 공표’ 혐의]]></title>
         <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115482106</id>
@@ -137,12 +144,5 @@
         <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115373379"/>
         <updated>2026-11-26T14:47:22.091Z</updated>
         <content type="html"><![CDATA[뉴스타파의&lt;신세계 부당 내부거래 의혹 보도&gt;가 한국기자협회의 제434회 이달의기자상(경제보도 부문)에 선정됐습니다. <br><br>이 보도는 신세계 그룹 계열사인 신세계면세점이 정유경 회장과 4촌관계인 여행사에게 부당하게 지원하고, 이로 인해 기존 업체들이 밀려난 사실을 보도했습니다. 보도 이후 '대기업 저승사자'로 불리는 서울국세청 조사4국의 특별 세무조사로 이어졌습니다. <br><br>탐사1팀 강민수 기자는 "국가가 부여한 면세점 특허가 신세계 총수 일가의 사익 추구에 이용된 것은 아닌지, 실질적인 책임 규명과 제도적 개선으로 이어지는지 끝까지 추적하겠다"고 수상 소감을 밝혔습니다.<br><br>👉'신세계 그룹 부당 내부거래 의혹' 보도 보러가기 : <span class="link_url">https://bit.ly/4AaGbuR</span>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA["유진의 YTN 인수 내가 도왔다"...윤 캠프 네트워크본부장 개입 의혹]]></title>
-        <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115367478</id>
-        <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115367478"/>
-        <updated>2026-11-26T04:54:40.106Z</updated>
-        <content type="html"><![CDATA[YTN 민영화 과정에 정권 차원의 부당한 개입이 있었던 게 아니냐는 의혹이 일고 있는 가운데 윤석열 대선캠프에서 네트워크본부장을 지낸 오을섭 씨가 유진그룹의 YTN 인수 과정에 관여했다는 구체적인 증언이 나왔습니다. 오 씨가 유진그룹의 부탁을 받고 공기업의 YTN 지분 매각을 추진했으며, 통일교의 YTN 인수를 돕던 건진법사 전성배 씨에게도 인수 과정에서 손을 떼달라고 요청했다는 내용입니다. 뉴스타파는 이 증언이 사실인지 추적했습니다.<br><br>🎬 더 자세한 내용을 영상에서 확인하세요 : <span class="link_url">https://youtu.be/NTKMtqK6XbY</span><br>📰 기사 보러가기 : <span class="link_url">https://newstapa.org/article/hNFZe</span>]]></content>
     </entry>
 </feed>
