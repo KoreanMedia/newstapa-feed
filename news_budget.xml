@@ -4,9 +4,17 @@
         <title>뉴스타파 ─ 뉴스 ─ 예산감시</title>
         <link>undefined</link>
         <description>undefined</description>
-        <lastBuildDate>Tue, 08 Dec 2026 04:02:49 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 15:25:21 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[대법원, 조희대 업추비 자료 공개 거부… 직접 쓴 판례와 정면 충돌]]></title>
+            <link>http://newstapa.org/article/hJU6x</link>
+            <guid>http://newstapa.org/article/hJU6x</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[대법원, 조희대 업추비 자료 공개 거부… 직접 쓴 판례와 정면 충돌]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/08153433-B051-6C4B-E9A2-7EDHH3K3DKQZU0BIJ687.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[조희대 ‘허위 업무추진비’… 경찰도 수사 착수, 국회는 국정조사 추진]]></title>
             <link>http://newstapa.org/article/H843M</link>
@@ -126,14 +134,6 @@
             <pubDate>Wed, 11 Mar 2026 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[뉴스타파X하승수, 전·현직 대통령실의 금고를 열어라]]></content:encoded>
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/03/11145118-8F58-C7CE-C525-UQL8J43KHAPXWSHACCBP.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[[기고] 지방의회 비리 감추는 국민권익위?]]></title>
-            <link>http://newstapa.org/article/-Yerm</link>
-            <guid>http://newstapa.org/article/-Yerm</guid>
-            <pubDate>Mon, 12 Jan 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[[기고] 지방의회 비리 감추는 국민권익위?]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/01/12160358-EBE0-3420-9245-QHO1ABKY2IWRCLRK2LIS.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
