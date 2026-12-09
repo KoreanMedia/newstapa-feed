@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://pf.kakao.com/_xkxkxjXl/posts</id>
     <title>뉴스타파 ─ 카카오톡 채널</title>
-    <updated>2026-12-09T01:44:06.010Z</updated>
+    <updated>2026-12-09T14:26:49.880Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://pf.kakao.com/cdn/rocket/channel-home-web/production/61960d3/assets/favicon-CmO6ClOa.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[윤석열 ‘계엄 정당화 주장’ 전파한 외교부 공무원들... 처분은 제각각]]></title>
+        <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115536586</id>
+        <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115536586"/>
+        <updated>2026-12-09T14:26:40.951Z</updated>
+        <content type="html"><![CDATA[외교부는 비상 계엄령이 해제된 2024년 12월 4일부터 사흘 간 윤석열 전 대통령의 '비상계엄 정당화 메시지'를 우방국과 외신에 전달하는 데 동원됐습니다.<br><br>이 메시지에는 '비상계엄이 헌법적 절차에 따라 선포됐다'다는 궤변이 담겨 있었습니다.<br><br>하지만 비슷한 메시지를 전달하는 데 동원된 외교부 간부들에 대한 처분은 제각각이었습니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/-W6aj</span>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[[🔴라이브] 대법원의 말은 대법원의 말로 반박한다]]></title>
         <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115524541</id>
@@ -137,12 +144,5 @@
         <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115391825"/>
         <updated>2026-11-27T17:26:27.262Z</updated>
         <content type="html"><![CDATA[경찰이 류희림 전 방송통신심의위원장을 ‘청부 민원’에 따른 업무방해 혐의로 공소청에 넘겼습니다. <br><br>뉴스타파가 류 전 위원장의 가족과 지인들이 뉴스타파 인용 보도를 심의해 달라는 민원을 넣었다고 보도한 지 약 3년 만입니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/V6tVV</span>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[변화]1366 보도 후, 정부 지침 개정...일부 센터 무기계약 전환]]></title>
-        <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115384008</id>
-        <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115384008"/>
-        <updated>2026-11-27T07:02:08.167Z</updated>
-        <content type="html"><![CDATA[성폭력·가정폭력 피해자가 한밤중에도 도움을 청할 수 있는 곳, 여성긴급전화 1366입니다. 한 해 30만 건이 넘는 상담이 이곳으로 들어옵니다. 365일 24시간, 누군가는 그 전화를 받기 위해 한 달에 6~8번 밤을 새웁니다.<br><br>지난 7월 뉴스타파 보도 이후, 성평등가족부가 지침을 고쳤습니다. 지자체에 직영을 적극 검토하라고 권고하고, 상담사 고용안정성을 높이라고 했습니다. 계약직으로 상담사를 뽑던 센터 5곳은 정규직이나 무기계약직으로 채용하기 시작했습니다.<br><br>하지만 지침은 '권고'에 그쳤습니다. 가장 많은 상담을 맡는 서울센터는 여전히 1년 계약직이고, 인력 공백도 그대로입니다. 지난해에만 상담사 정원의 4분의 1이 넘는 64명이 1366을 떠났습니다. 피해자의 전화를 받아줄 사람이 그 자리에 남을 수 있도록, 아직 바뀌어야 할 것이 많습니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/iBTSJ</span>]]></content>
     </entry>
 </feed>
