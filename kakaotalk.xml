@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://pf.kakao.com/_xkxkxjXl/posts</id>
     <title>뉴스타파 ─ 카카오톡 채널</title>
-    <updated>2026-12-09T14:26:49.880Z</updated>
+    <updated>2026-12-10T05:33:23.464Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://pf.kakao.com/cdn/rocket/channel-home-web/production/61960d3/assets/favicon-CmO6ClOa.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[한준호, '김병기 비리 보도 무마' 청탁 - 뉴스타파]]></title>
+        <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115543099</id>
+        <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115543099"/>
+        <updated>2026-12-10T05:33:14.269Z</updated>
+        <content type="html"><![CDATA[한준호 행정안전부 장관 후보자가 지난해 7월 뉴스타파 최승호 PD에게 전화해 김병기 의원(당시 더불어민주당 원내대표) 차남 관련 취재를 재고해달라고 청탁했습니다. <br><br>당시 뉴스타파는 김 의원 차남의 빗썸 특혜 채용 관련 의혹을 취재하고 있었습니다. 한 후보자가 최 PD에게 전화를 한 날은, 뉴스타파가 빗썸에 질의서를 보낸 바로 다음날이었습니다. <br><br>그는 언론 취재를 두고 ”자제해야 하는 일“이라고 하는 한편, 기사가 사실이 아니라면 “뉴스타파와 붙을 수밖에 없다”고도 했습니다. 이 같은 내용이 담긴 한 후보자의 육성 녹취를 공개합니다.<br><br>🎬 더 자세한 내용을 영상에서 확인하세요 : <span class="link_url">https://youtu.be/tpI2VE2IOyo</span><br>📰 기사 보러가기 : <span class="link_url">https://newstapa.org/article/ZChns</span>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[윤석열 ‘계엄 정당화 주장’ 전파한 외교부 공무원들... 처분은 제각각]]></title>
         <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115536586</id>
@@ -137,12 +144,5 @@
         <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115392111"/>
         <updated>2026-11-27T17:26:27.258Z</updated>
         <content type="html"><![CDATA[뉴스타파는 국회 ‘정치검찰 조작기소 국정조사 특위’의 청문회 기록 등 2천여쪽의 관련 문건과 영상회의록 등을 분석, 검찰의 증거조작 등 불법 수사 의혹 사례를 모아 유형별로 연속 보도하고 있습니다.<br><br>15번째 기사에서 김용진 기자는 쌍방울 대북송금 사건과 관련해 특검이 풀어야 할 과제를 조목조목 짚었습니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/Aq3oo</span>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[류희림 ‘청부민원’ 업무방해 혐의 송치… 뉴스타파 보도 3년 만]]></title>
-        <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115391825</id>
-        <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115391825"/>
-        <updated>2026-11-27T17:26:27.262Z</updated>
-        <content type="html"><![CDATA[경찰이 류희림 전 방송통신심의위원장을 ‘청부 민원’에 따른 업무방해 혐의로 공소청에 넘겼습니다. <br><br>뉴스타파가 류 전 위원장의 가족과 지인들이 뉴스타파 인용 보도를 심의해 달라는 민원을 넣었다고 보도한 지 약 3년 만입니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/V6tVV</span>]]></content>
     </entry>
 </feed>

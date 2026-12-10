@@ -4,9 +4,17 @@
         <title>Combined feed</title>
         <link>undefined</link>
         <description>undefined</description>
-        <lastBuildDate>Wed, 09 Dec 2026 14:26:49 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 05:33:23 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[한준호, '김병기 비리 보도 무마' 청탁 (뉴스타파 ─ 뉴스)]]></title>
+            <link>http://newstapa.org/article/ZChns</link>
+            <guid>http://newstapa.org/article/ZChns</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[한준호, '김병기 비리 보도 무마' 청탁]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/10093431-642D-6002-6756-OYQ1KM3COU3TFZ7SGDYX.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[윤석열 ‘계엄 정당화 주장’ 전파한 외교부 공무원들... 처분은 제각각 (뉴스타파 ─ 뉴스)]]></title>
             <link>http://newstapa.org/article/-W6aj</link>
@@ -128,12 +136,12 @@
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/11/27181704-9B5F-98F4-16F7-OVA698P5RLDRO38ZYNMJ.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
-            <title><![CDATA[[변화]1366 보도 후, 정부 지침 개정...일부 센터 무기계약 전환 (뉴스타파 ─ 뉴스)]]></title>
-            <link>http://newstapa.org/article/iBTSJ</link>
-            <guid>http://newstapa.org/article/iBTSJ</guid>
-            <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[[변화]1366 보도 후, 정부 지침 개정...일부 센터 무기계약 전환]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/11/27110513-033C-C63C-3C8F-BNR4AIZ3TMFQZ741VOYE.jpg" length="0" type="image/jpg"/>
+            <title><![CDATA[한준호, '김병기 비리 보도 무마' 청탁 (뉴스타파 ─ 뉴스 ─ 공직감시)]]></title>
+            <link>http://newstapa.org/article/ZChns</link>
+            <guid>http://newstapa.org/article/ZChns</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[한준호, '김병기 비리 보도 무마' 청탁]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/10093431-642D-6002-6756-OYQ1KM3COU3TFZ7SGDYX.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[윤석열 ‘계엄 정당화 주장’ 전파한 외교부 공무원들... 처분은 제각각 (뉴스타파 ─ 뉴스 ─ 공직감시)]]></title>
@@ -254,14 +262,6 @@
             <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[경찰, 김병기 송치... 뉴스타파 보도 1년 2개월 만]]></content:encoded>
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/11/24181822-143A-31A0-9333-1STO0MPSJ297QD59CTGI.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA['인천항의 봉이 김선달' 불법전대 통로 만들어준 인천항만공사... '이면계약'까지 체결 (뉴스타파 ─ 뉴스 ─ 공직감시)]]></title>
-            <link>http://newstapa.org/article/0ErN5</link>
-            <guid>http://newstapa.org/article/0ErN5</guid>
-            <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA['인천항의 봉이 김선달' 불법전대 통로 만들어준 인천항만공사... '이면계약'까지 체결]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/11/24180056-0F31-F3EC-9241-MB88T6ZFTKUBC5N1EEYT.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[[12.3 내란 2년] 내란 피고인 56명, 형 확정은 0명 (뉴스타파 ─ 뉴스 ─ 사법정의)]]></title>
@@ -3401,6 +3401,13 @@
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/04/03173137-A722-84D6-E94B-YG83UN1SM9TZNMVTD7PX.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
+            <title><![CDATA[한준호, '김병기 비리 보도 무마' 청탁 - 뉴스타파 (뉴스타파 ─ 카카오톡 채널)]]></title>
+            <link>https://pf.kakao.com/_xkxkxjXl/contents/posts/115543099</link>
+            <guid>https://pf.kakao.com/_xkxkxjXl/contents/posts/115543099</guid>
+            <pubDate>Thu, 10 Dec 2026 05:33:14 GMT</pubDate>
+            <content:encoded><![CDATA[한준호 행정안전부 장관 후보자가 지난해 7월 뉴스타파 최승호 PD에게 전화해 김병기 의원(당시 더불어민주당 원내대표) 차남 관련 취재를 재고해달라고 청탁했습니다. <br><br>당시 뉴스타파는 김 의원 차남의 빗썸 특혜 채용 관련 의혹을 취재하고 있었습니다. 한 후보자가 최 PD에게 전화를 한 날은, 뉴스타파가 빗썸에 질의서를 보낸 바로 다음날이었습니다. <br><br>그는 언론 취재를 두고 ”자제해야 하는 일“이라고 하는 한편, 기사가 사실이 아니라면 “뉴스타파와 붙을 수밖에 없다”고도 했습니다. 이 같은 내용이 담긴 한 후보자의 육성 녹취를 공개합니다.<br><br>🎬 더 자세한 내용을 영상에서 확인하세요 : <span class="link_url">https://youtu.be/tpI2VE2IOyo</span><br>📰 기사 보러가기 : <span class="link_url">https://newstapa.org/article/ZChns</span>]]></content:encoded>
+        </item>
+        <item>
             <title><![CDATA[윤석열 ‘계엄 정당화 주장’ 전파한 외교부 공무원들... 처분은 제각각 (뉴스타파 ─ 카카오톡 채널)]]></title>
             <link>https://pf.kakao.com/_xkxkxjXl/contents/posts/115536586</link>
             <guid>https://pf.kakao.com/_xkxkxjXl/contents/posts/115536586</guid>
@@ -3534,18 +3541,19 @@
             <content:encoded><![CDATA[뉴스타파는 국회 ‘정치검찰 조작기소 국정조사 특위’의 청문회 기록 등 2천여쪽의 관련 문건과 영상회의록 등을 분석, 검찰의 증거조작 등 불법 수사 의혹 사례를 모아 유형별로 연속 보도하고 있습니다.<br><br>15번째 기사에서 김용진 기자는 쌍방울 대북송금 사건과 관련해 특검이 풀어야 할 과제를 조목조목 짚었습니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/Aq3oo</span>]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[류희림 ‘청부민원’ 업무방해 혐의 송치… 뉴스타파 보도 3년 만 (뉴스타파 ─ 카카오톡 채널)]]></title>
-            <link>https://pf.kakao.com/_xkxkxjXl/contents/posts/115391825</link>
-            <guid>https://pf.kakao.com/_xkxkxjXl/contents/posts/115391825</guid>
-            <pubDate>Fri, 27 Nov 2026 17:26:27 GMT</pubDate>
-            <content:encoded><![CDATA[경찰이 류희림 전 방송통신심의위원장을 ‘청부 민원’에 따른 업무방해 혐의로 공소청에 넘겼습니다. <br><br>뉴스타파가 류 전 위원장의 가족과 지인들이 뉴스타파 인용 보도를 심의해 달라는 민원을 넣었다고 보도한 지 약 3년 만입니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/V6tVV</span>]]></content:encoded>
+            <title><![CDATA[한준호, '김병기 비리 보도 무마' 청탁 (뉴스타파 ─ 다음뉴스)]]></title>
+            <link>https://v.daum.net/v/20261210093606098</link>
+            <guid>https://v.daum.net/v/20261210093606098</guid>
+            <pubDate>Thu, 10 Dec 2026 05:33:22 GMT</pubDate>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261210093606098" class="link_column"><div class="cont_thumb"><strong class="tit_txt">한준호, '김병기 비리 보도 무마' 청탁</strong><span class="info_txt"><span class="txt_info">4시간 전</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F10%2Fnewstapa%2F20261210093611457naad.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F10%2Fnewstapa%2F20261210093611457naad.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
             <title><![CDATA[윤석열 ‘계엄 정당화 주장’ 전파한 외교부 공무원들... 처분은 제각각 (뉴스타파 ─ 다음뉴스)]]></title>
             <link>https://v.daum.net/v/20261209161123657</link>
             <guid>https://v.daum.net/v/20261209161123657</guid>
             <pubDate>Wed, 09 Dec 2026 14:26:49 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261209161123657" class="link_column"><div class="cont_thumb"><strong class="tit_txt">윤석열 ‘계엄 정당화 주장’ 전파한 외교부 공무원들... 처분은 제각각</strong><span class="info_txt"><span class="txt_info">7시간 전</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F09%2Fnewstapa%2F20261209161124239kgyk.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261209161123657" class="link_column"><div class="cont_thumb"><strong class="tit_txt">윤석열 ‘계엄 정당화 주장’ 전파한 외교부 공무원들... 처분은 제각각</strong><span class="info_txt"><span class="txt_info">22시간 전</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F09%2Fnewstapa%2F20261209161124239kgyk.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F09%2Fnewstapa%2F20261209161124239kgyk.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3561,7 +3569,7 @@
             <link>https://v.daum.net/v/20261208134639388</link>
             <guid>https://v.daum.net/v/20261208134639388</guid>
             <pubDate>Tue, 08 Dec 2026 15:25:21 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261208134639388" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[현장에서] 3만 8천원 파스타가 19만 7천원짜리 식사가 되기까지</strong><span class="info_txt"><span class="txt_info">1일 전</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F08%2Fnewstapa%2F20261208134640741sfvh.png" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261208134639388" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[현장에서] 3만 8천원 파스타가 19만 7천원짜리 식사가 되기까지</strong><span class="info_txt"><span class="txt_info">2일 전</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F08%2Fnewstapa%2F20261208134640741sfvh.png" class="thumb_g" alt=""></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F08%2Fnewstapa%2F20261208134640741sfvh.png" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3601,7 +3609,7 @@
             <link>https://v.daum.net/v/20261203141123602</link>
             <guid>https://v.daum.net/v/20261203141123602</guid>
             <pubDate>Fri, 04 Dec 2026 05:47:38 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261203141123602" class="link_column"><div class="cont_thumb"><strong class="tit_txt">‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑯ 피고인에게 유리한 증거 외면</strong><span class="info_txt"><span class="txt_info">6일 전</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F03%2Fnewstapa%2F20261203141124915hmzo.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261203141123602" class="link_column"><div class="cont_thumb"><strong class="tit_txt">‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑯ 피고인에게 유리한 증거 외면</strong><span class="info_txt"><span class="txt_info">2026. 12. 3.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F03%2Fnewstapa%2F20261203141124915hmzo.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F03%2Fnewstapa%2F20261203141124915hmzo.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3769,14 +3777,6 @@
             <pubDate>Wed, 18 Nov 2026 16:16:20 GMT</pubDate>
             <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261118172118211" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[인사이드 도이체방크]'북한' 적힌 거래도 통과…도이체방크 대북 제재 감시 '구멍'</strong><span class="info_txt"><span class="txt_info">2026. 11. 18.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F18%2Fnewstapa%2F20261118172119398tppc.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F18%2Fnewstapa%2F20261118172119398tppc.jpg" length="0" type="image/q70/"/>
-        </item>
-        <item>
-            <title><![CDATA[[인사이드 도이체방크]하나은행 파나마 지점은 왜 도이체방크 결제망에서 퇴출됐나 (뉴스타파 ─ 다음뉴스)]]></title>
-            <link>https://v.daum.net/v/20261118171622943</link>
-            <guid>https://v.daum.net/v/20261118171622943</guid>
-            <pubDate>Wed, 18 Nov 2026 16:16:20 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261118171622943" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[인사이드 도이체방크]하나은행 파나마 지점은 왜 도이체방크 결제망에서 퇴출됐나</strong><span class="info_txt"><span class="txt_info">2026. 11. 18.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F18%2Fnewstapa%2F20261118171623930vdhv.png" class="thumb_g" alt=""></div></a>]]></content:encoded>
-            <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F18%2Fnewstapa%2F20261118171623930vdhv.png" length="0" type="image/q70/"/>
         </item>
     </channel>
 </rss>
