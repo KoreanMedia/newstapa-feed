@@ -4,9 +4,25 @@
         <title>Combined feed</title>
         <link>undefined</link>
         <description>undefined</description>
-        <lastBuildDate>Thu, 17 Dec 2026 04:55:20 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 11:30:37 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[[주간 뉴스타파] 숙의란 이름의 원자력 전차, 질문도 근거도 없었다 (뉴스타파 ─ 뉴스)]]></title>
+            <link>http://newstapa.org/article/inpDH</link>
+            <guid>http://newstapa.org/article/inpDH</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[[주간 뉴스타파] 숙의란 이름의 원자력 전차, 질문도 근거도 없었다]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/17174700-6B23-4E7D-4840-T6Z1T0NC62L6ABB3G1YS.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[현장에서] 미얀마에서 온 보라색 목도리, 그리고 30만 원 (뉴스타파 ─ 뉴스)]]></title>
+            <link>http://newstapa.org/article/RpQvi</link>
+            <guid>http://newstapa.org/article/RpQvi</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[[현장에서] 미얀마에서 온 보라색 목도리, 그리고 30만 원]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/17164231-D19F-1678-A265-2UPK36IQ5QJ9QD2C1S3B.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[대통령실 특활비 소송 ①재판이 시작됐다 (뉴스타파 ─ 뉴스)]]></title>
             <link>http://newstapa.org/article/lnbYm</link>
@@ -118,22 +134,6 @@
             <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[[12.3 내란 2년] 내란 피고인 56명, 형 확정은 0명]]></content:encoded>
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/03163330-EBAF-0D1C-FB5E-6MV64S25YCQA1UAMOEVU.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑯ 피고인에게 유리한 증거 외면 (뉴스타파 ─ 뉴스)]]></title>
-            <link>http://newstapa.org/article/V8WLC</link>
-            <guid>http://newstapa.org/article/V8WLC</guid>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑯ 피고인에게 유리한 증거 외면]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/03140649-8FB4-9836-8C80-FYXTKKU4IWBP158LGH83.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[<벨트검사의 배신④> 성범죄 전문 벨트검사, 가출 아동 성범죄자 변호 (뉴스타파 ─ 뉴스)]]></title>
-            <link>http://newstapa.org/article/g01Q7</link>
-            <guid>http://newstapa.org/article/g01Q7</guid>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[&lt;벨트검사의 배신④&gt; 성범죄 전문 벨트검사, 가출 아동 성범죄자 변호]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/02155141-BDD6-5BEA-CE12-QCH0IW3A2NWE8IRC5SQQ.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[[칼럼] 한준호 임명으로 본 이 대통령 인사의 치명적 결함 (뉴스타파 ─ 뉴스 ─ 공직감시)]]></title>
@@ -1032,6 +1032,14 @@
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2025/12/05112458-E6BB-34DF-3719-6G5JF0XHG93VJL0BY7G0.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
+            <title><![CDATA[[현장에서] 미얀마에서 온 보라색 목도리, 그리고 30만 원 (뉴스타파 ─ 뉴스 ─ )]]></title>
+            <link>http://newstapa.org/article/RpQvi</link>
+            <guid>http://newstapa.org/article/RpQvi</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[[현장에서] 미얀마에서 온 보라색 목도리, 그리고 30만 원]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/17164231-D19F-1678-A265-2UPK36IQ5QJ9QD2C1S3B.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
             <title><![CDATA[[변화]1366 보도 후, 정부 지침 개정...일부 센터 무기계약 전환 (뉴스타파 ─ 뉴스 ─ )]]></title>
             <link>http://newstapa.org/article/iBTSJ</link>
             <guid>http://newstapa.org/article/iBTSJ</guid>
@@ -1150,14 +1158,6 @@
             <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[국민의힘 김민수 최고위원, 국회 공인 ‘악덕 고용주’였다]]></content:encoded>
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/09/22175124-515A-2F2C-CE7A-6GTAT7PTOFO7F2QXLHB9.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA['체불왕' 박영우 딸의 거짓말… 국회가 위증 혐의로 고발한다 (뉴스타파 ─ 뉴스 ─ )]]></title>
-            <link>http://newstapa.org/article/whOQw</link>
-            <guid>http://newstapa.org/article/whOQw</guid>
-            <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA['체불왕' 박영우 딸의 거짓말… 국회가 위증 혐의로 고발한다]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/09/18173623-85D4-07FB-9A86-DG9TYOYTUROOTIAQSI9Z.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[경찰이 외면한 이태원 참사 '추가 압사 신고'... 책임 축소하려 했나 (뉴스타파 ─ 뉴스 ─ 공공안전)]]></title>
@@ -3401,6 +3401,20 @@
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/04/03173137-A722-84D6-E94B-YG83UN1SM9TZNMVTD7PX.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
+            <title><![CDATA[[주간 뉴스타파] 숙의란 이름의 원자력 전차, 질문도 근거도 없었다 (뉴스타파 ─ 카카오톡 채널)]]></title>
+            <link>https://pf.kakao.com/_xkxkxjXl/contents/posts/115638961</link>
+            <guid>https://pf.kakao.com/_xkxkxjXl/contents/posts/115638961</guid>
+            <pubDate>Thu, 17 Dec 2026 11:30:29 GMT</pubDate>
+            <content:encoded><![CDATA[[🔴라이브 예고] '전력수급기본계획을 위한 원전 공론화위원회'가 정책 권고안을 제출했습니다. 이 위원회의 활동 목표는 원자력 발전이 미래 전력 수요 가운데 얼마만큼을 감당할지, 또 그에 맞춰 어떤 원전 정책을 추진해야 할지 사회적 논의를 통해 결정하는 것입니다. 에너지 전환 정책과 미래 에너지 믹스의 향방을 바꿀 수 있는 중요한 분기점입니다.<br><br>77일간의 논의로 도출된 이번 권고안 내용에 대해 '결론이 없는 결론'이라는 평가가 나옵니다. 미래 전력 수요가 얼마나 될지 모르기 때문에 원전의 비중 또한 그때그때 다를 수밖에 없다는 식의 결론입니다. 전문가들은 예견된 맹탕 결과라고 말합니다. 숙의 절차로 포장했지만, 실상은 여론 수렴과 합의 도출의 진정성이 없는 '답정너' 절차였습니다. 원전 확대가 낳을 문제를 꿰뚫는 질문도, 시민들이 판단할 근거도, 신중한 검증도 실종됐습니다.<br><br>정부는 AI 산업 성장과 메가 프로젝트를 뒷받침하겠다며 원전 드라이브를 걸고 있습니다. 하지만 뉴스타파가 앞서 시작된 해외 K-원전 프로젝트의 이면을 살펴봤더니 연일 이상 신호를 보내고 있었습니다. 한때는 '잭팟'이라고 떠들썩했던 해외 원전 사업이 실상은 국민에게 돌아오는 빚이었습니다.  <br><br>오늘 밤 8시, 주간 뉴스타파에서는 해외 원전 사업의 면면을 취재한 조원일 기자와 시민사회를 대표하는 에너지 전문가 이헌석 에너지정의행동 정책위원이 출연합니다. 많은 시청과 관심 바랍니다!<br><br>👉 뉴스타파 라이브 바로가기 : <span class="link_url">https://www.youtube.com/live/r9jNA1-5AXo</span>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[[현장에서] 미얀마에서 온 보라색 목도리, 그리고 30만 원 (뉴스타파 ─ 카카오톡 채널)]]></title>
+            <link>https://pf.kakao.com/_xkxkxjXl/contents/posts/115637800</link>
+            <guid>https://pf.kakao.com/_xkxkxjXl/contents/posts/115637800</guid>
+            <pubDate>Thu, 17 Dec 2026 11:30:29 GMT</pubDate>
+            <content:encoded><![CDATA[지난 12일, 한 미얀마 여성이 뉴스타파 취재기자에게 하얀 봉투를 건넸습니다. 봉투에는 뉴스타파 후원금 30만 원이 들어 있었습니다. 겉면에는 미얀마어로 짧은 글귀가 적혀 있었습니다.<br><br>‘가슴 깊이, 기억하며.’<br><br>봉투를 건넨 사람은 지난 7월 1일 KTX 공사 현장에서 숨진 미얀마 이주노동자 고 아웅민우 씨의 아내, 친마이마이 씨입니다. 그는 후원하는 이유를 이렇게 전했습니다.<br><br>“한국인의 일이 아닌데도 열심히 보도해 주셔서 진심으로 감사했습니다.”<br><br>‘한국인의 일이 아닌데도…’<br><br>한국 땅에서, 한국 정부가 추진하는 국책사업 현장에서, 한국 시민들이 주로 이용할 철도를 건설하다 목숨을 잃은 이주노동자. 그의 죽음은 분명 우리 사회의 일입니다. 그런데도 한국 언론에 고맙다며 후원금을 건넨 유족의 마음 앞에 고개가 숙여집니다.<br><br>친마이마이 씨는 한국 정부에 누구도 죽지 않고 일할 수 있는 일터를 만들어 달라고 당부했습니다. 하지만 아웅민우 씨가 숨진 뒤부터 11월 말까지 이주노동자 40명이 숨지거나 실종됐습니다.<br><br>뉴스타파는 그가 전해 온 30만 원의 무게를 마음에 새기고, 일터의 안전 문제를 고발하고 기록하는 일을 이어가겠습니다.<br><br>친마이마이 씨와 아웅민우 씨의 이야기, 전문은 링크에서 보실 수 있습니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/RpQvi</span>]]></content:encoded>
+        </item>
+        <item>
             <title><![CDATA[🧾2026년 연말정산 및 기부금영수증 안내🧾 (뉴스타파 ─ 카카오톡 채널)]]></title>
             <link>https://pf.kakao.com/_xkxkxjXl/contents/posts/115630279</link>
             <guid>https://pf.kakao.com/_xkxkxjXl/contents/posts/115630279</guid>
@@ -3527,25 +3541,27 @@
             <content:encoded><![CDATA["그거 해서 돈이 돼요?" 아시아를 15년간 취재한 한 기자가 가장 많이 들은 말입니다.<br> <br>석 달 치 월급만 남았을 때, 원칙을 버리느니 문을 닫겠다고 했던 대구·경북의 뉴스민. 두 달 만에 연 3000만 원 가량 후원이 끊기고 소송까지 당했지만 끝내 이긴 뉴스앤조이. 후원회원 0명에서 시작해 무급을 버티고 최저임금에 닿은 인천의 뉴스하다. 재판을 1심부터 최종심까지 끝까지 따라가는 코트워치. 창간 10년이 다 되도록 일본에 경쟁자가 나타나지 않았다는 일본 도쿄의 탄사(Tansa).<br> <br>한국과 일본의 독립언론 8곳이 직접 썼습니다. 어떻게 시작했고, 어떻게 버텼고, 왜 아직도 하는지.<br> <br>『2026 KINN 리포트: 독립언론, 함께 홀로서기』<br>뉴스민 · 뉴스앤조이 · 뉴스어디 · 뉴스하다 · 두니아 · 디프레임 · 코트워치 · Tansa<br>+ 비영리 독립언론 창업 실전 매뉴얼<br> <br>"세상에 이런 곳은 하나쯤 있어야 한다고 생각해서요." 두니아에 정기 후원을 시작한 한 시민의 대답입니다. 이 책은 그 '이런 곳'들의 기록입니다.<br> <br>지금 3대 서점에서 예약 판매 중<br>▶ 교보문고 <span class="link_url">https://is.gd/TWWQZ0</span><br>▶ 예스24 <span class="link_url">https://is.gd/hhIR69</span><br>▶ 알라딘 <span class="link_url">https://is.gd/BfWbyE</span><br> <br>#KINN리포트 #독립언론함께홀로서기 #독립언론 #뉴스타파 #도서출판뉴스타파 #신간 #예약판매]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[[주간 뉴스타파] 12.3 비상계엄 2년, 잊으면 반복된다 (뉴스타파 ─ 카카오톡 채널)]]></title>
-            <link>https://pf.kakao.com/_xkxkxjXl/contents/posts/115468474</link>
-            <guid>https://pf.kakao.com/_xkxkxjXl/contents/posts/115468474</guid>
-            <pubDate>Fri, 04 Dec 2026 05:47:29 GMT</pubDate>
-            <content:encoded><![CDATA[[🔴라이브 예고] "나라의 근본이 무너지고 존망의 위기에 처하게 됐다", "대적하는 이론과 세력들을 주님의 공의로 다스려 달라". 내란 우두머리 혐의로 1심 무기징역을 선고받은 윤석열이 내란 2년에 쓴 옥중 서신 내용입니다. 그가 저지른 12·3 내란과 그 후과를 온전히 감당해야 했던 전 국민의 등골이 서늘해지는 망발입니다. <br><br>2년의 시간, 분노의 감정과 죄에 대한 기억은 흩어집니다. 내란 책임자의 망발과 민주 질서를 흔드는 낭설은 그 틈을 비집고 목소리를 키웁니다. 이 궤변을 잠재우고 내란의 잔재를 청산하는 일은 이제 재판정에 맡겨졌습니다. 증거와 법리를 따져 죄의 무게를 재는 지난한 작업이지만, 또 어떤 권력자가 떠올릴지 모를 무도한 계획을 막기 위해 반드시 완수해야 하는 일입니다. <br><br>12.3 내란이 발생한 지 꼭 2년이 되는 날 방송되는 주간 뉴스타파는 그간의 내란 재판 상황을 기록하고, 책임자들의 이름과 행적을 기억하는 데 집중합니다. 주요 재판 진행 과정을 살펴보고 법리와 국민 눈높이에 맞는 처분이 내려졌는지 점검합니다. 민변 12·3 내란 진상규명 TF의 박용흘 변호사, 그리고 사법전문기자인 이범준 전문위원이 출연합니다. 많은 시청과 관심 바랍니다.<br><br>👉 뉴스타파 라이브 바로가기 : <span class="link_url">https://www.youtube.com/live/KtDbJRD2zpU</span>]]></content:encoded>
+            <title><![CDATA[[주간 뉴스타파] 숙의란 이름의 원자력 전차, 질문도 근거도 없었다 (뉴스타파 ─ 다음뉴스)]]></title>
+            <link>https://v.daum.net/v/20261217175604246</link>
+            <guid>https://v.daum.net/v/20261217175604246</guid>
+            <pubDate>Thu, 17 Dec 2026 11:30:36 GMT</pubDate>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261217175604246" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[주간 뉴스타파] 숙의란 이름의 원자력 전차, 질문도 근거도 없었다</strong><span class="info_txt"><span class="txt_info">2시간 전</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F17%2Fnewstapa%2F20261217175606905mlcr.jpg"></div></a>]]></content:encoded>
+            <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F17%2Fnewstapa%2F20261217175606905mlcr.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
-            <title><![CDATA[[12.3 내란 2년] 내란 피고인 56명, 형 확정은 0명 (뉴스타파 ─ 카카오톡 채널)]]></title>
-            <link>https://pf.kakao.com/_xkxkxjXl/contents/posts/115467757</link>
-            <guid>https://pf.kakao.com/_xkxkxjXl/contents/posts/115467757</guid>
-            <pubDate>Fri, 04 Dec 2026 05:47:29 GMT</pubDate>
-            <content:encoded><![CDATA[2024년 12월 3일, 윤석열 전 대통령이 불법 계엄을 선포한 지 2년이 됐습니다. 뉴스타파는 내란의 청산이 어디까지 왔는지 짚어보고, 시민의 주권 행사에 필요한 정보를 제공하고자 합니다.<br><br>이에 내란 혐의로 기소된 사건과 피고인을 전수 조사했습니다. 법원 선고와 특검 발표, 언론 보도 등을 토대로 2026년 12월 3일 정오 기준 각 사건의 재판 현황을 정리했습니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/a8Ow4</span>]]></content:encoded>
+            <title><![CDATA[[현장에서] 미얀마에서 온 보라색 목도리, 그리고 30만 원 (뉴스타파 ─ 다음뉴스)]]></title>
+            <link>https://v.daum.net/v/20261217164635520</link>
+            <guid>https://v.daum.net/v/20261217164635520</guid>
+            <pubDate>Thu, 17 Dec 2026 11:30:36 GMT</pubDate>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261217164635520" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[현장에서] 미얀마에서 온 보라색 목도리, 그리고 30만 원</strong><span class="info_txt"><span class="txt_info">3시간 전</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F17%2Fnewstapa%2F20261217164636976quzw.png"></div></a>]]></content:encoded>
+            <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F17%2Fnewstapa%2F20261217164636976quzw.png" length="0" type="image/q70/"/>
         </item>
         <item>
             <title><![CDATA[대통령실 특활비 소송 ①재판이 시작됐다 (뉴스타파 ─ 다음뉴스)]]></title>
             <link>https://v.daum.net/v/20261216113123906</link>
             <guid>https://v.daum.net/v/20261216113123906</guid>
             <pubDate>Wed, 16 Dec 2026 06:56:48 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261216113123906" class="link_column"><div class="cont_thumb"><strong class="tit_txt">대통령실 특활비 소송 ①재판이 시작됐다</strong><span class="info_txt"><span class="txt_info">1일 전</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F16%2Fnewstapa%2F20261216113124188xszc.png" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261216113123906" class="link_column"><div class="cont_thumb"><strong class="tit_txt">대통령실 특활비 소송 ①재판이 시작됐다</strong><span class="info_txt"><span class="txt_info">1일 전</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F16%2Fnewstapa%2F20261216113124188xszc.png"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F16%2Fnewstapa%2F20261216113124188xszc.png" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3553,7 +3569,7 @@
             <link>https://v.daum.net/v/20261216105104491</link>
             <guid>https://v.daum.net/v/20261216105104491</guid>
             <pubDate>Wed, 16 Dec 2026 06:56:48 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261216105104491" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[칼럼] 한준호 임명으로 본 이 대통령 인사의 치명적 결함</strong><span class="info_txt"><span class="txt_info">1일 전</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F16%2Fnewstapa%2F20261216105105894aehl.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261216105104491" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[칼럼] 한준호 임명으로 본 이 대통령 인사의 치명적 결함</strong><span class="info_txt"><span class="txt_info">1일 전</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F16%2Fnewstapa%2F20261216105105894aehl.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F16%2Fnewstapa%2F20261216105105894aehl.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3561,7 +3577,7 @@
             <link>https://v.daum.net/v/20261216103104471</link>
             <guid>https://v.daum.net/v/20261216103104471</guid>
             <pubDate>Wed, 16 Dec 2026 06:56:48 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261216103104471" class="link_column"><div class="cont_thumb"><strong class="tit_txt">K원전 이상신호... 손실은 누구 몫인가</strong><span class="info_txt"><span class="txt_info">1일 전</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F16%2Fnewstapa%2F20261216182206152dmgv.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261216103104471" class="link_column"><div class="cont_thumb"><strong class="tit_txt">K원전 이상신호... 손실은 누구 몫인가</strong><span class="info_txt"><span class="txt_info">1일 전</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F16%2Fnewstapa%2F20261216182206152dmgv.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F16%2Fnewstapa%2F20261216182206152dmgv.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3569,7 +3585,7 @@
             <link>https://v.daum.net/v/20261215172104496</link>
             <guid>https://v.daum.net/v/20261215172104496</guid>
             <pubDate>Tue, 15 Dec 2026 13:13:15 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261215172104496" class="link_column"><div class="cont_thumb"><strong class="tit_txt">‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑰ '쪼개진 기소와 협조자 봐주기'</strong><span class="info_txt"><span class="txt_info">1일 전</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F15%2Fnewstapa%2F20261215172105854ovhs.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261215172104496" class="link_column"><div class="cont_thumb"><strong class="tit_txt">‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑰ '쪼개진 기소와 협조자 봐주기'</strong><span class="info_txt"><span class="txt_info">2일 전</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F15%2Fnewstapa%2F20261215172105854ovhs.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F15%2Fnewstapa%2F20261215172105854ovhs.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3577,7 +3593,7 @@
             <link>https://v.daum.net/v/20261215162104424</link>
             <guid>https://v.daum.net/v/20261215162104424</guid>
             <pubDate>Tue, 15 Dec 2026 13:13:15 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261215162104424" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[다큐 뉴스타파] 만일 당신이 범죄피해자가 된다면</strong><span class="info_txt"><span class="txt_info">1일 전</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F15%2Fnewstapa%2F20261215162131248kvjo.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261215162104424" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[다큐 뉴스타파] 만일 당신이 범죄피해자가 된다면</strong><span class="info_txt"><span class="txt_info">2일 전</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F15%2Fnewstapa%2F20261215162131248kvjo.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F15%2Fnewstapa%2F20261215162131248kvjo.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3585,7 +3601,7 @@
             <link>https://v.daum.net/v/20261210174638166</link>
             <guid>https://v.daum.net/v/20261210174638166</guid>
             <pubDate>Thu, 10 Dec 2026 22:02:58 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261210174638166" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[주간 뉴스타파] 보도 무마 시도 언론인, 윗선 심기 경호 행안장관</strong><span class="info_txt"><span class="txt_info">6일 전</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F10%2Fnewstapa%2F20261210174640859krzl.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261210174638166" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[주간 뉴스타파] 보도 무마 시도 언론인, 윗선 심기 경호 행안장관</strong><span class="info_txt"><span class="txt_info">2026. 12. 10.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F10%2Fnewstapa%2F20261210174640859krzl.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F10%2Fnewstapa%2F20261210174640859krzl.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3593,7 +3609,7 @@
             <link>https://v.daum.net/v/20261210093606098</link>
             <guid>https://v.daum.net/v/20261210093606098</guid>
             <pubDate>Thu, 10 Dec 2026 05:33:22 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261210093606098" class="link_column"><div class="cont_thumb"><strong class="tit_txt">한준호, '김병기 비리 보도 무마' 청탁</strong><span class="info_txt"><span class="txt_info">2026. 12. 10.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F10%2Fnewstapa%2F20261210093611457naad.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261210093606098" class="link_column"><div class="cont_thumb"><strong class="tit_txt">한준호, '김병기 비리 보도 무마' 청탁</strong><span class="info_txt"><span class="txt_info">2026. 12. 10.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F10%2Fnewstapa%2F20261210093611457naad.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F10%2Fnewstapa%2F20261210093611457naad.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3601,7 +3617,7 @@
             <link>https://v.daum.net/v/20261209161123657</link>
             <guid>https://v.daum.net/v/20261209161123657</guid>
             <pubDate>Wed, 09 Dec 2026 14:26:49 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261209161123657" class="link_column"><div class="cont_thumb"><strong class="tit_txt">윤석열 ‘계엄 정당화 주장’ 전파한 외교부 공무원들... 처분은 제각각</strong><span class="info_txt"><span class="txt_info">2026. 12. 9.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F09%2Fnewstapa%2F20261209161124239kgyk.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261209161123657" class="link_column"><div class="cont_thumb"><strong class="tit_txt">윤석열 ‘계엄 정당화 주장’ 전파한 외교부 공무원들... 처분은 제각각</strong><span class="info_txt"><span class="txt_info">2026. 12. 9.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F09%2Fnewstapa%2F20261209161124239kgyk.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F09%2Fnewstapa%2F20261209161124239kgyk.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3609,7 +3625,7 @@
             <link>https://v.daum.net/v/20261208153605177</link>
             <guid>https://v.daum.net/v/20261208153605177</guid>
             <pubDate>Tue, 08 Dec 2026 15:25:21 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261208153605177" class="link_column"><div class="cont_thumb"><strong class="tit_txt">대법원, 조희대 업추비 자료 공개 거부… 직접 쓴 판례와 정면 충돌</strong><span class="info_txt"><span class="txt_info">2026. 12. 8.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F08%2Fnewstapa%2F20261208174406796yvjz.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261208153605177" class="link_column"><div class="cont_thumb"><strong class="tit_txt">대법원, 조희대 업추비 자료 공개 거부… 직접 쓴 판례와 정면 충돌</strong><span class="info_txt"><span class="txt_info">2026. 12. 8.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F08%2Fnewstapa%2F20261208174406796yvjz.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F08%2Fnewstapa%2F20261208174406796yvjz.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3617,7 +3633,7 @@
             <link>https://v.daum.net/v/20261208134639388</link>
             <guid>https://v.daum.net/v/20261208134639388</guid>
             <pubDate>Tue, 08 Dec 2026 15:25:21 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261208134639388" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[현장에서] 3만 8천원 파스타가 19만 7천원짜리 식사가 되기까지</strong><span class="info_txt"><span class="txt_info">2026. 12. 8.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F08%2Fnewstapa%2F20261208134640741sfvh.png" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261208134639388" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[현장에서] 3만 8천원 파스타가 19만 7천원짜리 식사가 되기까지</strong><span class="info_txt"><span class="txt_info">2026. 12. 8.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F08%2Fnewstapa%2F20261208134640741sfvh.png"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F08%2Fnewstapa%2F20261208134640741sfvh.png" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3625,7 +3641,7 @@
             <link>https://v.daum.net/v/20261207153104877</link>
             <guid>https://v.daum.net/v/20261207153104877</guid>
             <pubDate>Mon, 07 Dec 2026 14:50:57 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261207153104877" class="link_column"><div class="cont_thumb"><strong class="tit_txt">공정위, 신세계면세점 ‘일감 몰아주기’ 의혹 조사 착수</strong><span class="info_txt"><span class="txt_info">2026. 12. 7.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F07%2Fnewstapa%2F20261207153105806hmeu.png" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261207153104877" class="link_column"><div class="cont_thumb"><strong class="tit_txt">공정위, 신세계면세점 ‘일감 몰아주기’ 의혹 조사 착수</strong><span class="info_txt"><span class="txt_info">2026. 12. 7.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F07%2Fnewstapa%2F20261207153105806hmeu.png"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F07%2Fnewstapa%2F20261207153105806hmeu.png" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3633,7 +3649,7 @@
             <link>https://v.daum.net/v/20261204155106364</link>
             <guid>https://v.daum.net/v/20261204155106364</guid>
             <pubDate>Fri, 04 Dec 2026 14:27:40 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261204155106364" class="link_column"><div class="cont_thumb"><strong class="tit_txt">권익현 부안군수, 뉴스타파 인터뷰 발언으로 재판행... ‘허위사실 공표’ 혐의</strong><span class="info_txt"><span class="txt_info">2026. 12. 4.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F04%2Fnewstapa%2F20261204155108012exvc.png" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261204155106364" class="link_column"><div class="cont_thumb"><strong class="tit_txt">권익현 부안군수, 뉴스타파 인터뷰 발언으로 재판행... ‘허위사실 공표’ 혐의</strong><span class="info_txt"><span class="txt_info">2026. 12. 4.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F04%2Fnewstapa%2F20261204155108012exvc.png"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F04%2Fnewstapa%2F20261204155108012exvc.png" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3641,7 +3657,7 @@
             <link>https://v.daum.net/v/20261203171633062</link>
             <guid>https://v.daum.net/v/20261203171633062</guid>
             <pubDate>Fri, 04 Dec 2026 05:47:38 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261203171633062" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[주간 뉴스타파] 12·3 비상계엄 2년, 잊으면 반복된다</strong><span class="info_txt"><span class="txt_info">2026. 12. 3.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F03%2Fnewstapa%2F20261203171635923qzvv.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261203171633062" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[주간 뉴스타파] 12·3 비상계엄 2년, 잊으면 반복된다</strong><span class="info_txt"><span class="txt_info">2026. 12. 3.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F03%2Fnewstapa%2F20261203171635923qzvv.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F03%2Fnewstapa%2F20261203171635923qzvv.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3649,7 +3665,7 @@
             <link>https://v.daum.net/v/20261203163604952</link>
             <guid>https://v.daum.net/v/20261203163604952</guid>
             <pubDate>Fri, 04 Dec 2026 05:47:38 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261203163604952" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[12.3 내란 2년] 내란 피고인 56명, 형 확정은 0명</strong><span class="info_txt"><span class="txt_info">2026. 12. 3.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F03%2Fnewstapa%2F20261203163605656cuuv.png" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261203163604952" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[12.3 내란 2년] 내란 피고인 56명, 형 확정은 0명</strong><span class="info_txt"><span class="txt_info">2026. 12. 3.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F03%2Fnewstapa%2F20261203163605656cuuv.png"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F03%2Fnewstapa%2F20261203163605656cuuv.png" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3657,7 +3673,7 @@
             <link>https://v.daum.net/v/20261203141123602</link>
             <guid>https://v.daum.net/v/20261203141123602</guid>
             <pubDate>Fri, 04 Dec 2026 05:47:38 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261203141123602" class="link_column"><div class="cont_thumb"><strong class="tit_txt">‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑯ 피고인에게 유리한 증거 외면</strong><span class="info_txt"><span class="txt_info">2026. 12. 3.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F03%2Fnewstapa%2F20261203141124915hmzo.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261203141123602" class="link_column"><div class="cont_thumb"><strong class="tit_txt">‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑯ 피고인에게 유리한 증거 외면</strong><span class="info_txt"><span class="txt_info">2026. 12. 3.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F03%2Fnewstapa%2F20261203141124915hmzo.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F03%2Fnewstapa%2F20261203141124915hmzo.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3665,7 +3681,7 @@
             <link>https://v.daum.net/v/20261202155606183</link>
             <guid>https://v.daum.net/v/20261202155606183</guid>
             <pubDate>Thu, 03 Dec 2026 04:40:36 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261202155606183" class="link_column"><div class="cont_thumb"><strong class="tit_txt">&lt;벨트검사의 배신④&gt; 성범죄 전문 벨트검사, 가출 아동 성범죄자 변호</strong><span class="info_txt"><span class="txt_info">2026. 12. 2.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F02%2Fnewstapa%2F20261202155612921qqpn.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261202155606183" class="link_column"><div class="cont_thumb"><strong class="tit_txt">&lt;벨트검사의 배신④&gt; 성범죄 전문 벨트검사, 가출 아동 성범죄자 변호</strong><span class="info_txt"><span class="txt_info">2026. 12. 2.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F02%2Fnewstapa%2F20261202155612921qqpn.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F02%2Fnewstapa%2F20261202155612921qqpn.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3673,7 +3689,7 @@
             <link>https://v.daum.net/v/20261202104122676</link>
             <guid>https://v.daum.net/v/20261202104122676</guid>
             <pubDate>Wed, 02 Dec 2026 04:03:40 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261202104122676" class="link_column"><div class="cont_thumb"><strong class="tit_txt">전국법관대표회의가 간과한 조희대 대법원의 헌법상 책무</strong><span class="info_txt"><span class="txt_info">2026. 12. 2.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F02%2Fnewstapa%2F20261202104124268upns.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261202104122676" class="link_column"><div class="cont_thumb"><strong class="tit_txt">전국법관대표회의가 간과한 조희대 대법원의 헌법상 책무</strong><span class="info_txt"><span class="txt_info">2026. 12. 2.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F02%2Fnewstapa%2F20261202104124268upns.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F02%2Fnewstapa%2F20261202104124268upns.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3681,7 +3697,7 @@
             <link>https://v.daum.net/v/20261201180106249</link>
             <guid>https://v.daum.net/v/20261201180106249</guid>
             <pubDate>Wed, 02 Dec 2026 04:03:40 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261201180106249" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[난중칼럼] 법관대표회의는 사법파동에서 무엇을 배웠나</strong><span class="info_txt"><span class="txt_info">2026. 12. 1.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F01%2Fnewstapa%2F20261201180108015lbmy.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261201180106249" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[난중칼럼] 법관대표회의는 사법파동에서 무엇을 배웠나</strong><span class="info_txt"><span class="txt_info">2026. 12. 1.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F01%2Fnewstapa%2F20261201180108015lbmy.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F01%2Fnewstapa%2F20261201180108015lbmy.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3689,7 +3705,7 @@
             <link>https://v.daum.net/v/20261201152122141</link>
             <guid>https://v.daum.net/v/20261201152122141</guid>
             <pubDate>Tue, 01 Dec 2026 06:32:21 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261201152122141" class="link_column"><div class="cont_thumb"><strong class="tit_txt">류희림 ‘친동생 민원 보고 안 받았다’ 국감 증언은 허위... 위증 재판 1심서 유죄</strong><span class="info_txt"><span class="txt_info">2026. 12. 1.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F01%2Fnewstapa%2F20261201152124241nbyt.png" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261201152122141" class="link_column"><div class="cont_thumb"><strong class="tit_txt">류희림 ‘친동생 민원 보고 안 받았다’ 국감 증언은 허위... 위증 재판 1심서 유죄</strong><span class="info_txt"><span class="txt_info">2026. 12. 1.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F01%2Fnewstapa%2F20261201152124241nbyt.png"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F01%2Fnewstapa%2F20261201152124241nbyt.png" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3697,7 +3713,7 @@
             <link>https://v.daum.net/v/20261130153106664</link>
             <guid>https://v.daum.net/v/20261130153106664</guid>
             <pubDate>Mon, 30 Nov 2026 15:10:24 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261130153106664" class="link_column"><div class="cont_thumb"><strong class="tit_txt">대법원, 한덕수 ‘계엄 전 행위’에 무죄 취지... 가장 무거운 혐의가 흔들렸다</strong><span class="info_txt"><span class="txt_info">2026. 11. 30.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F30%2Fnewstapa%2F20261130153107435swal.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261130153106664" class="link_column"><div class="cont_thumb"><strong class="tit_txt">대법원, 한덕수 ‘계엄 전 행위’에 무죄 취지... 가장 무거운 혐의가 흔들렸다</strong><span class="info_txt"><span class="txt_info">2026. 11. 30.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F30%2Fnewstapa%2F20261130153107435swal.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F30%2Fnewstapa%2F20261130153107435swal.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3705,7 +3721,7 @@
             <link>https://v.daum.net/v/20261127184124470</link>
             <guid>https://v.daum.net/v/20261127184124470</guid>
             <pubDate>Fri, 27 Nov 2026 17:26:35 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261127184124470" class="link_column"><div class="cont_thumb"><strong class="tit_txt">‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑮ ‘창고’에 불려간 공범, 146번 온 참고인, 검사의 전화</strong><span class="info_txt"><span class="txt_info">2026. 11. 27.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F27%2Fnewstapa%2F20261127184125466ueex.png" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261127184124470" class="link_column"><div class="cont_thumb"><strong class="tit_txt">‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑮ ‘창고’에 불려간 공범, 146번 온 참고인, 검사의 전화</strong><span class="info_txt"><span class="txt_info">2026. 11. 27.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F27%2Fnewstapa%2F20261127184125466ueex.png"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F27%2Fnewstapa%2F20261127184125466ueex.png" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3720,7 +3736,7 @@
             <link>https://v.daum.net/v/20261127111634216</link>
             <guid>https://v.daum.net/v/20261127111634216</guid>
             <pubDate>Fri, 27 Nov 2026 07:02:15 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261127111634216" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[변화]1366 보도 후, 정부 지침 개정...일부 센터 무기계약 전환</strong><span class="info_txt"><span class="txt_info">2026. 11. 27.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F27%2Fnewstapa%2F20261127111635544cxcn.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261127111634216" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[변화]1366 보도 후, 정부 지침 개정...일부 센터 무기계약 전환</strong><span class="info_txt"><span class="txt_info">2026. 11. 27.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F27%2Fnewstapa%2F20261127111635544cxcn.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F27%2Fnewstapa%2F20261127111635544cxcn.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3728,7 +3744,7 @@
             <link>https://v.daum.net/v/20261126174604307</link>
             <guid>https://v.daum.net/v/20261126174604307</guid>
             <pubDate>Thu, 26 Nov 2026 14:47:29 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261126174604307" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[주간 뉴스타파] COP31 결정문 합의 불발, 부끄러움은 왜 우리의 몫인가</strong><span class="info_txt"><span class="txt_info">2026. 11. 26.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F26%2Fnewstapa%2F20261126174607148vfvs.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261126174604307" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[주간 뉴스타파] COP31 결정문 합의 불발, 부끄러움은 왜 우리의 몫인가</strong><span class="info_txt"><span class="txt_info">2026. 11. 26.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F26%2Fnewstapa%2F20261126174607148vfvs.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F26%2Fnewstapa%2F20261126174607148vfvs.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3736,7 +3752,7 @@
             <link>https://v.daum.net/v/20261126100104689</link>
             <guid>https://v.daum.net/v/20261126100104689</guid>
             <pubDate>Thu, 26 Nov 2026 04:54:48 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261126100104689" class="link_column"><div class="cont_thumb"><strong class="tit_txt">"유진의 YTN 인수 내가 도왔다"...윤 캠프 네트워크본부장 개입 의혹</strong><span class="info_txt"><span class="txt_info">2026. 11. 26.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F27%2Fnewstapa%2F20261127165310355shuo.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261126100104689" class="link_column"><div class="cont_thumb"><strong class="tit_txt">"유진의 YTN 인수 내가 도왔다"...윤 캠프 네트워크본부장 개입 의혹</strong><span class="info_txt"><span class="txt_info">2026. 11. 26.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F27%2Fnewstapa%2F20261127165310355shuo.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F27%2Fnewstapa%2F20261127165310355shuo.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3744,7 +3760,7 @@
             <link>https://v.daum.net/v/20261125175124922</link>
             <guid>https://v.daum.net/v/20261125175124922</guid>
             <pubDate>Wed, 25 Nov 2026 13:59:01 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261125175124922" class="link_column"><div class="cont_thumb"><strong class="tit_txt">국정원 자료 제공 숨긴 카이스트 연구진 "논문 출처 수정하겠다"</strong><span class="info_txt"><span class="txt_info">2026. 11. 25.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F25%2Fnewstapa%2F20261125175125246xjms.png" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261125175124922" class="link_column"><div class="cont_thumb"><strong class="tit_txt">국정원 자료 제공 숨긴 카이스트 연구진 "논문 출처 수정하겠다"</strong><span class="info_txt"><span class="txt_info">2026. 11. 25.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F25%2Fnewstapa%2F20261125175125246xjms.png"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F25%2Fnewstapa%2F20261125175125246xjms.png" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3752,7 +3768,7 @@
             <link>https://v.daum.net/v/20261125173122866</link>
             <guid>https://v.daum.net/v/20261125173122866</guid>
             <pubDate>Wed, 25 Nov 2026 13:59:01 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261125173122866" class="link_column"><div class="cont_thumb"><strong class="tit_txt">&lt;벨트검사의 배신③ &gt; 환경 범죄 전문 벨트검사, ‘최악 공해 기업’ 영풍 변호</strong><span class="info_txt"><span class="txt_info">2026. 11. 25.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F25%2Fnewstapa%2F20261125173128287bwww.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261125173122866" class="link_column"><div class="cont_thumb"><strong class="tit_txt">&lt;벨트검사의 배신③ &gt; 환경 범죄 전문 벨트검사, ‘최악 공해 기업’ 영풍 변호</strong><span class="info_txt"><span class="txt_info">2026. 11. 25.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F25%2Fnewstapa%2F20261125173128287bwww.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F25%2Fnewstapa%2F20261125173128287bwww.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3760,23 +3776,8 @@
             <link>https://v.daum.net/v/20261125160604297</link>
             <guid>https://v.daum.net/v/20261125160604297</guid>
             <pubDate>Wed, 25 Nov 2026 13:59:01 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261125160604297" class="link_column"><div class="cont_thumb"><strong class="tit_txt">경찰이 외면한 이태원 참사 '추가 압사 신고'... 책임 축소하려 했나</strong><span class="info_txt"><span class="txt_info">2026. 11. 25.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F25%2Fnewstapa%2F20261125160613429jyat.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261125160604297" class="link_column"><div class="cont_thumb"><strong class="tit_txt">경찰이 외면한 이태원 참사 '추가 압사 신고'... 책임 축소하려 했나</strong><span class="info_txt"><span class="txt_info">2026. 11. 25.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F25%2Fnewstapa%2F20261125160613429jyat.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F25%2Fnewstapa%2F20261125160613429jyat.jpg" length="0" type="image/q70/"/>
-        </item>
-        <item>
-            <title><![CDATA[[인사이드 도이체방크]'1MDB 횡령' 조 로우 자금 2500억 원 처리…'만수르 요트' 빚 상환 의혹도 (뉴스타파 ─ 다음뉴스)]]></title>
-            <link>https://v.daum.net/v/20261125104634052</link>
-            <guid>https://v.daum.net/v/20261125104634052</guid>
-            <pubDate>Wed, 25 Nov 2026 03:31:37 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261125104634052" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[인사이드 도이체방크]'1MDB 횡령' 조 로우 자금 2500억 원 처리…'만수르 요트' 빚 상환 의혹도</strong><span class="info_txt"><span class="txt_info">2026. 11. 25.</span></span></div><div class="wrap_thumb"><img src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F25%2Fnewstapa%2F20261125104635931bgjq.jpg" class="thumb_g" alt=""></div></a>]]></content:encoded>
-            <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202611%2F25%2Fnewstapa%2F20261125104635931bgjq.jpg" length="0" type="image/q70/"/>
-        </item>
-        <item>
-            <title><![CDATA[경찰, 김병기 송치... 뉴스타파 보도 1년 2개월 만 (뉴스타파 ─ 다음뉴스)]]></title>
-            <link>https://v.daum.net/v/20261124182122984</link>
-            <guid>https://v.daum.net/v/20261124182122984</guid>
-            <pubDate>Tue, 24 Nov 2026 20:01:07 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261124182122984" class="link_column"><div class="cont_thumb"><strong class="tit_txt">경찰, 김병기 송치... 뉴스타파 보도 1년 2개월 만</strong><span class="info_txt"><span class="txt_info">2026. 11. 24.</span></span></div><div class="wrap_thumb"></div></a>]]></content:encoded>
         </item>
     </channel>
 </rss>
