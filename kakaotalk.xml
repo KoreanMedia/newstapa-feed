@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://pf.kakao.com/_xkxkxjXl/posts</id>
     <title>뉴스타파 ─ 카카오톡 채널</title>
-    <updated>2026-12-16T23:50:22.760Z</updated>
+    <updated>2026-12-17T04:55:20.670Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
-    <icon>https://pf.kakao.com/cdn/rocket/channel-home-web/production/61960d3/assets/favicon-CmO6ClOa.ico</icon>
+    <icon>https://pf.kakao.com/cdn/rocket/channel-home-web/production/6bff4a2/assets/favicon-CmO6ClOa.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[🧾2026년 연말정산 및 기부금영수증 안내🧾]]></title>
+        <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115630279</id>
+        <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115630279"/>
+        <updated>2026-12-17T04:55:11.346Z</updated>
+        <content type="html"><![CDATA[올해도 뉴스타파와 함께해 주셔서 감사합니다. 뉴스타파는 공익단체(구 기부금대상 민간단체)로 지정되어 있어 연말정산 세액공제가 가능합니다.<br><br>연말정산 간소화 서비스에 후원 내역이 자동 반영되려면 본명과 주민등록번호 13자리가 모두 정확하게 등록되어 있어야 합니다.<br><br>· 등록 기한: 2026년 12월 31일까지<br><br>※ 이미 본명과 주민등록번호를 정확하게 등록하신 회원은 별도로 신청하실 필요가 없습니다.<br><br>자세한 등록 방법과 기부금영수증 발급 안내는 뉴스타파 홈페이지 공지 사항을 확인해 주세요.<br><br>👉 공지 사항 보러 가기: <span class="link_url">https://www.kcij.org/notice/u/9fgW1</span>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[대통령실 특활비 소송 ①재판이 시작됐다]]></title>
         <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115616155</id>
@@ -137,12 +144,5 @@
         <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115467757"/>
         <updated>2026-12-04T05:47:29.825Z</updated>
         <content type="html"><![CDATA[2024년 12월 3일, 윤석열 전 대통령이 불법 계엄을 선포한 지 2년이 됐습니다. 뉴스타파는 내란의 청산이 어디까지 왔는지 짚어보고, 시민의 주권 행사에 필요한 정보를 제공하고자 합니다.<br><br>이에 내란 혐의로 기소된 사건과 피고인을 전수 조사했습니다. 법원 선고와 특검 발표, 언론 보도 등을 토대로 2026년 12월 3일 정오 기준 각 사건의 재판 현황을 정리했습니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/a8Ow4</span>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑯ 피고인에게 유리한 증거 외면]]></title>
-        <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115464643</id>
-        <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115464643"/>
-        <updated>2026-12-04T05:47:29.828Z</updated>
-        <content type="html"><![CDATA['쌍방울 대북송금' 사건과 김용 전 민주연구원 부원장의 '불법 대선자금' 사건. 두 사건에서 검찰이 주요 증거와 증언을 외면했다는 의혹이 제기됐습니다. 쌍방울 사건에서는 국정원이 확보한 북한 정찰총국 소속 리호남의 동선 정보가 재판에 제출되지 않았습니다. 김용 사건에서는 유동규 전 본부장에게 3억 원을 빌려줬다는 철거업자가 검찰 수사 과정에서 단 한 차례도 조사받지 않았습니다.<br><br>뉴스타파는 국회 '정치검찰 조작기소 국정조사 특위' 청문회 기록 등 2천여 쪽에 달하는 문건을 분석했습니다. 이를 토대로 두 사건에서 불거진 검찰의 '증거 외면' 의혹을 짚어보고, 이임성 특검이 밝혀야 할 핵심 쟁점을 정리했습니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/V8WLC</span>]]></content>
     </entry>
 </feed>
