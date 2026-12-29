@@ -4,9 +4,25 @@
         <title>뉴스타파 ─ 뉴스</title>
         <link>undefined</link>
         <description>undefined</description>
-        <lastBuildDate>Tue, 29 Dec 2026 02:13:59 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 10:32:35 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑳(종결편) 조작기소 의혹, 윗선은 어디인가]]></title>
+            <link>http://newstapa.org/article/ZiLvz</link>
+            <guid>http://newstapa.org/article/ZiLvz</guid>
+            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑳(종결편) 조작기소 의혹, 윗선은 어디인가]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/29175420-1BB4-05C0-3528-CH4R2H91UE16PLVU3AG3.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[칼럼] 방첩사는 해체돼도 역사의 책임은 사라지지 않는다]]></title>
+            <link>http://newstapa.org/article/vnJds</link>
+            <guid>http://newstapa.org/article/vnJds</guid>
+            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[[칼럼] 방첩사는 해체돼도 역사의 책임은 사라지지 않는다]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/29114643-CE5F-25E1-5A4E-U8R5KB3E8GI3808400UQ.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[여의도 ‘교복 행진’에 국힘 연계 극우 청년 단체 관여]]></title>
             <link>http://newstapa.org/article/nhvU8</link>
@@ -118,22 +134,6 @@
             <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[K원전 이상신호... 손실은 누구 몫인가]]></content:encoded>
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/16101616-D03A-41B4-D3ED-RZQSZ2OBG4PIDKOWV0E7.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑰ '쪼개진 기소와 협조자 봐주기']]></title>
-            <link>http://newstapa.org/article/2nd6M</link>
-            <guid>http://newstapa.org/article/2nd6M</guid>
-            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑰ '쪼개진 기소와 협조자 봐주기']]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/15171612-6C23-274A-C53C-3PK3845ZZ53XKREO4TKU.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[[다큐 뉴스타파] 만일 당신이 범죄피해자가 된다면]]></title>
-            <link>http://newstapa.org/article/Yva1d</link>
-            <guid>http://newstapa.org/article/Yva1d</guid>
-            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[[다큐 뉴스타파] 만일 당신이 범죄피해자가 된다면]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/15161815-4E57-7708-24E5-I8UFRTUOUNUV89Q2WLIU.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
