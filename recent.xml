@@ -4,9 +4,33 @@
         <title>뉴스타파 ─ 뉴스</title>
         <link>undefined</link>
         <description>undefined</description>
-        <lastBuildDate>Wed, 30 Dec 2026 00:10:55 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 07:42:01 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[조희대 탄핵 반대 ‘청년 단체’ 25곳 전수 조사...계엄 옹호·리박스쿨 관련 단체도 참여]]></title>
+            <link>http://newstapa.org/article/ht9oc</link>
+            <guid>http://newstapa.org/article/ht9oc</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[조희대 탄핵 반대 ‘청년 단체’ 25곳 전수 조사...계엄 옹호·리박스쿨 관련 단체도 참여]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/30163053-7BE5-EC01-7F2C-HQQ4A4VBS61BYK30LL5J.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[2026 뉴스타파 회원의 날 "회원 여러분 감사합니다"]]></title>
+            <link>http://newstapa.org/article/5lIhk</link>
+            <guid>http://newstapa.org/article/5lIhk</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[2026 뉴스타파 회원의 날 "회원 여러분 감사합니다"]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/30144618-F00F-A8ED-AF2E-39MSBYW9WOUN1WKKVTRK.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[변화] "크리스마스 선물 같은 판결"... 대법원, '소금기업 기술 탈취' 사실로 인정]]></title>
+            <link>http://newstapa.org/article/Mspzn</link>
+            <guid>http://newstapa.org/article/Mspzn</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[[변화] "크리스마스 선물 같은 판결"... 대법원, '소금기업 기술 탈취' 사실로 인정]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/30100154-7BBA-FD7F-005B-B7FY1LXO78C0FNOJHIYA.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑳(종결편) 조작기소 의혹, 윗선은 어디인가]]></title>
             <link>http://newstapa.org/article/ZiLvz</link>
@@ -110,30 +134,6 @@
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[[현장에서] 미얀마에서 온 보라색 목도리, 그리고 30만 원]]></content:encoded>
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/17164231-D19F-1678-A265-2UPK36IQ5QJ9QD2C1S3B.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[대통령실 특활비 소송 ①재판이 시작됐다]]></title>
-            <link>http://newstapa.org/article/lnbYm</link>
-            <guid>http://newstapa.org/article/lnbYm</guid>
-            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[대통령실 특활비 소송 ①재판이 시작됐다]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/16112402-D255-726F-9844-VI2SZCCF3ILPCAN1KDT9.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[[칼럼] 한준호 임명으로 본 이 대통령 인사의 치명적 결함]]></title>
-            <link>http://newstapa.org/article/T3Mns</link>
-            <guid>http://newstapa.org/article/T3Mns</guid>
-            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[[칼럼] 한준호 임명으로 본 이 대통령 인사의 치명적 결함]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/16104456-F405-6DFC-CE0E-LGJ233M60T9U78X8ONMD.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[K원전 이상신호... 손실은 누구 몫인가]]></title>
-            <link>http://newstapa.org/article/vexeh</link>
-            <guid>http://newstapa.org/article/vexeh</guid>
-            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[K원전 이상신호... 손실은 누구 몫인가]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/16101616-D03A-41B4-D3ED-RZQSZ2OBG4PIDKOWV0E7.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
