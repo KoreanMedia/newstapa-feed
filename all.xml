@@ -4,9 +4,17 @@
         <title>Combined feed</title>
         <link>undefined</link>
         <description>undefined</description>
-        <lastBuildDate>Thu, 31 Dec 2026 10:18:44 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 18:28:22 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[[목격자들] 그래도 바람은 분다 (뉴스타파 ─ 뉴스)]]></title>
+            <link>http://newstapa.org/article/psmb1</link>
+            <guid>http://newstapa.org/article/psmb1</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[[목격자들] 그래도 바람은 분다]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/31140401-36A7-5986-E185-LO9D3NYG6D5U5QGBXTFV.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[[변화] 해경, '봉이 김선달' 업체 6곳 압수수색 (뉴스타파 ─ 뉴스)]]></title>
             <link>http://newstapa.org/article/HN6YF</link>
@@ -126,14 +134,6 @@
             <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[‘검찰범죄’ 특검이 밝혀야 할 50가지 의혹⑱ 덮고 덮고, 또 덮었다]]></content:encoded>
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/18171304-2A1F-3D05-DF48-XWGWITS1EZPZ415S96VQ.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[국민의힘, 이태원 참사 특조위원에 '윤석열 대통령실 고위인사' 추천 (뉴스타파 ─ 뉴스)]]></title>
-            <link>http://newstapa.org/article/YJp42</link>
-            <guid>http://newstapa.org/article/YJp42</guid>
-            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[국민의힘, 이태원 참사 특조위원에 '윤석열 대통령실 고위인사' 추천]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/18112355-8D01-6DAB-3769-1R926WTOWQW08DO6YJ87.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[[변화] 해경, '봉이 김선달' 업체 6곳 압수수색 (뉴스타파 ─ 뉴스 ─ 공직감시)]]></title>
@@ -1032,6 +1032,14 @@
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2025/12/05112458-E6BB-34DF-3719-6G5JF0XHG93VJL0BY7G0.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
+            <title><![CDATA[[목격자들] 그래도 바람은 분다 (뉴스타파 ─ 뉴스 ─ )]]></title>
+            <link>http://newstapa.org/article/psmb1</link>
+            <guid>http://newstapa.org/article/psmb1</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[[목격자들] 그래도 바람은 분다]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/31140401-36A7-5986-E185-LO9D3NYG6D5U5QGBXTFV.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
             <title><![CDATA[[현장1열] 결혼식 대신 세 번의 장례식… 제주항공 참사 2년 (뉴스타파 ─ 뉴스 ─ )]]></title>
             <link>http://newstapa.org/article/gBHrz</link>
             <guid>http://newstapa.org/article/gBHrz</guid>
@@ -1150,14 +1158,6 @@
             <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[노동자 3명 숨진 천안 기름공장…16년간 노동부 감독 기록 '0']]></content:encoded>
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/10/15151431-6448-EBDA-4B64-0TBVS91N2TKUQ5F82UB1.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[[K-어업의 브로커들] ⑤수협·해수부 해명 팩트체크…결과는 X, X, X, △ (뉴스타파 ─ 뉴스 ─ )]]></title>
-            <link>http://newstapa.org/article/Fe5qR</link>
-            <guid>http://newstapa.org/article/Fe5qR</guid>
-            <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[[K-어업의 브로커들] ⑤수협·해수부 해명 팩트체크…결과는 X, X, X, △]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/10/08175103-32E3-00B5-B2C8-C7UCHMCWQTL842VF0RSO.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
             <title><![CDATA[[현장1열] 결혼식 대신 세 번의 장례식… 제주항공 참사 2년 (뉴스타파 ─ 뉴스 ─ 공공안전)]]></title>
@@ -3401,6 +3401,13 @@
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/04/03173137-A722-84D6-E94B-YG83UN1SM9TZNMVTD7PX.jpg" length="0" type="image/jpg"/>
         </item>
         <item>
+            <title><![CDATA[[목격자들] 그래도 바람은 분다 (뉴스타파 ─ 카카오톡 채널)]]></title>
+            <link>https://pf.kakao.com/_xkxkxjXl/contents/posts/115824461</link>
+            <guid>https://pf.kakao.com/_xkxkxjXl/contents/posts/115824461</guid>
+            <pubDate>Thu, 31 Dec 2026 18:28:14 GMT</pubDate>
+            <content:encoded><![CDATA[“사랑하는 외손녀에게, 외갓집에 와서 여름을 보내거라.” 이여진 감독은 할아버지의 편지를 읽고 어린 시절을 보냈던 부산 외갓집으로 향합니다. 감독은 매일 검은 비닐봉지에 버려진 물건들을 담아 오는 할아버지가 궁금해 카메라를 들었습니다. 할아버지는 어떤 이유로  누군가 버린 물건들을 주워 와 다시 정성스럽게 고치는 것일까요?<br><br>올해 마지막 &lt;목격자들&gt;은 제31회 부산국제영화제에 초청된 장편 다큐멘터리 &lt;바람의 빛깔&gt;의 단편 버전인 이여진 감독의 &lt;그래도 바람은 분다&gt;입니다.<br><br>손녀의 다정한 시선으로 담아낸 할아버지의 이야기를 통해 우리가 무심코 쓸모없다고 여겨온 것들 속에 여전히 남아 있는 가치와 존엄을 돌아보는 시간이 되길 바랍니다.<br><br>🎬 더 자세한 내용을 영상에서 확인하세요 : <span class="link_url">https://youtu.be/W5fJw77-moE</span><br>📰 기사 보러가기 : <span class="link_url">https://newstapa.org/article/psmb1</span>]]></content:encoded>
+        </item>
+        <item>
             <title><![CDATA[[변화] 해경, '봉이 김선달' 업체 6곳 압수수색 (뉴스타파 ─ 카카오톡 채널)]]></title>
             <link>https://pf.kakao.com/_xkxkxjXl/contents/posts/115826193</link>
             <guid>https://pf.kakao.com/_xkxkxjXl/contents/posts/115826193</guid>
@@ -3534,25 +3541,26 @@
             <content:encoded><![CDATA[뉴스타파는 국회 ‘정치검찰 조작기소 국정조사 특위’의 청문회 기록 등 2천여쪽의 관련 문건과 영상회의록 등을 분석, 검찰의 증거조작 등 불법 수사 의혹 사례를 모아 유형별로 연속 보도하고 있습니다.<br><br>연속보도 19번째 이야기는 이른바 ‘연어 술 파티' 의혹 이면에 있는 검찰의 조작 정황, 마치 검찰과 합을 맞춘 듯 전광석화처럼 움직였던 류희림 방심위의 의혹을 다룹니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/TtLAG</span>]]></content:encoded>
         </item>
         <item>
-            <title><![CDATA[[해설 조희대 탄핵] ① 소추의결서의 사실관계 오류 (뉴스타파 ─ 카카오톡 채널)]]></title>
-            <link>https://pf.kakao.com/_xkxkxjXl/contents/posts/115681557</link>
-            <guid>https://pf.kakao.com/_xkxkxjXl/contents/posts/115681557</guid>
-            <pubDate>Mon, 21 Dec 2026 12:41:14 GMT</pubDate>
-            <content:encoded><![CDATA[조희대 대법원장에 대한 탄핵심판이 시작됐습니다. 탄핵을 둘러싼 정치적 논란이 이어지는 가운데, 국회가 헌법재판소에 제출한 탄핵소추의결서에 다수의 사실관계 오류가 있다는 지적이 나왔습니다.<br><br>해외 사례부터 재판 일정, 법률 조항과 헌법재판소 결정의 인용까지. 서울대 법학연구소 연구원인 이범준 전문위원이 탄핵소추의결서의 문제점을 짚고, 이번 탄핵심판을 헌법적 관점에서 살펴봅니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/gN1eI</span>]]></content:encoded>
+            <title><![CDATA[[목격자들] 그래도 바람은 분다 (뉴스타파 ─ 다음뉴스)]]></title>
+            <link>https://v.daum.net/v/20261231200606647</link>
+            <guid>https://v.daum.net/v/20261231200606647</guid>
+            <pubDate>Thu, 31 Dec 2026 18:28:21 GMT</pubDate>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261231200606647" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[목격자들] 그래도 바람은 분다</strong><span class="info_txt"><span class="txt_info">7시간 전</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F31%2Fnewstapa%2F20261231200614061pugy.jpg"></div></a>]]></content:encoded>
+            <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F31%2Fnewstapa%2F20261231200614061pugy.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
             <title><![CDATA[[변화] 해경, '봉이 김선달' 업체 6곳 압수수색 (뉴스타파 ─ 다음뉴스)]]></title>
             <link>https://v.daum.net/v/20261231152123457</link>
             <guid>https://v.daum.net/v/20261231152123457</guid>
             <pubDate>Thu, 31 Dec 2026 10:18:43 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261231152123457" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[변화] 해경, '봉이 김선달' 업체 6곳 압수수색</strong><span class="info_txt"><span class="txt_info">3시간 전</span></span></div><div class="wrap_thumb"></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261231152123457" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[변화] 해경, '봉이 김선달' 업체 6곳 압수수색</strong><span class="info_txt"><span class="txt_info">12시간 전</span></span></div><div class="wrap_thumb"></div></a>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[[현장1열] 결혼식 대신 세 번의 장례식… 제주항공 참사 2년 (뉴스타파 ─ 다음뉴스)]]></title>
             <link>https://v.daum.net/v/20261231142123269</link>
             <guid>https://v.daum.net/v/20261231142123269</guid>
             <pubDate>Thu, 31 Dec 2026 10:18:43 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261231142123269" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[현장1열] 결혼식 대신 세 번의 장례식… 제주항공 참사 2년</strong><span class="info_txt"><span class="txt_info">4시간 전</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F31%2Fnewstapa%2F20261231142126759hinh.jpg"></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261231142123269" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[현장1열] 결혼식 대신 세 번의 장례식… 제주항공 참사 2년</strong><span class="info_txt"><span class="txt_info">13시간 전</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F31%2Fnewstapa%2F20261231142126759hinh.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F31%2Fnewstapa%2F20261231142126759hinh.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3616,7 +3624,7 @@
             <link>https://v.daum.net/v/20261224195106479</link>
             <guid>https://v.daum.net/v/20261224195106479</guid>
             <pubDate>Thu, 24 Dec 2026 13:23:41 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261224195106479" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[주간 뉴스타파] 2026 뉴스타파 연말정산, 꿈꾸던 기자가 되었나요</strong><span class="info_txt"><span class="txt_info">6일 전</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F24%2Fnewstapa%2F20261224195110107kvlm.jpg"></div></a>]]></content:encoded>
+            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261224195106479" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[주간 뉴스타파] 2026 뉴스타파 연말정산, 꿈꾸던 기자가 되었나요</strong><span class="info_txt"><span class="txt_info">2026. 12. 24.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F24%2Fnewstapa%2F20261224195110107kvlm.jpg"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F24%2Fnewstapa%2F20261224195110107kvlm.jpg" length="0" type="image/q70/"/>
         </item>
         <item>
@@ -3769,14 +3777,6 @@
             <pubDate>Tue, 08 Dec 2026 15:25:21 GMT</pubDate>
             <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261208134639388" class="link_column"><div class="cont_thumb"><strong class="tit_txt">[현장에서] 3만 8천원 파스타가 19만 7천원짜리 식사가 되기까지</strong><span class="info_txt"><span class="txt_info">2026. 12. 8.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F08%2Fnewstapa%2F20261208134640741sfvh.png"></div></a>]]></content:encoded>
             <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F08%2Fnewstapa%2F20261208134640741sfvh.png" length="0" type="image/q70/"/>
-        </item>
-        <item>
-            <title><![CDATA[공정위, 신세계면세점 ‘일감 몰아주기’ 의혹 조사 착수 (뉴스타파 ─ 다음뉴스)]]></title>
-            <link>https://v.daum.net/v/20261207153104877</link>
-            <guid>https://v.daum.net/v/20261207153104877</guid>
-            <pubDate>Mon, 07 Dec 2026 14:50:57 GMT</pubDate>
-            <content:encoded><![CDATA[<a href="https://v.daum.net/v/20261207153104877" class="link_column"><div class="cont_thumb"><strong class="tit_txt">공정위, 신세계면세점 ‘일감 몰아주기’ 의혹 조사 착수</strong><span class="info_txt"><span class="txt_info">2026. 12. 7.</span></span></div><div class="wrap_thumb"><img class="thumb_g" alt="" src="//img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F07%2Fnewstapa%2F20261207153105806hmeu.png"></div></a>]]></content:encoded>
-            <enclosure url="https://img1.daumcdn.net/thumb/S200x132.q70/?fname=https%3A%2F%2Ft1.daumcdn.net%2Fnews%2F202612%2F07%2Fnewstapa%2F20261207153105806hmeu.png" length="0" type="image/q70/"/>
         </item>
     </channel>
 </rss>

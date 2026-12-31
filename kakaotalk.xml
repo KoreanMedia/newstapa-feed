@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://pf.kakao.com/_xkxkxjXl/posts</id>
     <title>뉴스타파 ─ 카카오톡 채널</title>
-    <updated>2026-12-31T10:18:44.059Z</updated>
+    <updated>2026-12-31T18:28:21.983Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://pf.kakao.com/cdn/rocket/channel-home-web/production/8b9e1e0/assets/favicon-CmO6ClOa.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[[목격자들] 그래도 바람은 분다]]></title>
+        <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115824461</id>
+        <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115824461"/>
+        <updated>2026-12-31T18:28:14.035Z</updated>
+        <content type="html"><![CDATA[“사랑하는 외손녀에게, 외갓집에 와서 여름을 보내거라.” 이여진 감독은 할아버지의 편지를 읽고 어린 시절을 보냈던 부산 외갓집으로 향합니다. 감독은 매일 검은 비닐봉지에 버려진 물건들을 담아 오는 할아버지가 궁금해 카메라를 들었습니다. 할아버지는 어떤 이유로  누군가 버린 물건들을 주워 와 다시 정성스럽게 고치는 것일까요?<br><br>올해 마지막 &lt;목격자들&gt;은 제31회 부산국제영화제에 초청된 장편 다큐멘터리 &lt;바람의 빛깔&gt;의 단편 버전인 이여진 감독의 &lt;그래도 바람은 분다&gt;입니다.<br><br>손녀의 다정한 시선으로 담아낸 할아버지의 이야기를 통해 우리가 무심코 쓸모없다고 여겨온 것들 속에 여전히 남아 있는 가치와 존엄을 돌아보는 시간이 되길 바랍니다.<br><br>🎬 더 자세한 내용을 영상에서 확인하세요 : <span class="link_url">https://youtu.be/W5fJw77-moE</span><br>📰 기사 보러가기 : <span class="link_url">https://newstapa.org/article/psmb1</span>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[[변화] 해경, '봉이 김선달' 업체 6곳 압수수색]]></title>
         <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115826193</id>
@@ -137,12 +144,5 @@
         <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115684610"/>
         <updated>2026-12-21T12:41:14.526Z</updated>
         <content type="html"><![CDATA[뉴스타파는 국회 ‘정치검찰 조작기소 국정조사 특위’의 청문회 기록 등 2천여쪽의 관련 문건과 영상회의록 등을 분석, 검찰의 증거조작 등 불법 수사 의혹 사례를 모아 유형별로 연속 보도하고 있습니다.<br><br>연속보도 19번째 이야기는 이른바 ‘연어 술 파티' 의혹 이면에 있는 검찰의 조작 정황, 마치 검찰과 합을 맞춘 듯 전광석화처럼 움직였던 류희림 방심위의 의혹을 다룹니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/TtLAG</span>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[[해설 조희대 탄핵] ① 소추의결서의 사실관계 오류]]></title>
-        <id>https://pf.kakao.com/_xkxkxjXl/contents/posts/115681557</id>
-        <link href="https://pf.kakao.com/_xkxkxjXl/contents/posts/115681557"/>
-        <updated>2026-12-21T12:41:14.526Z</updated>
-        <content type="html"><![CDATA[조희대 대법원장에 대한 탄핵심판이 시작됐습니다. 탄핵을 둘러싼 정치적 논란이 이어지는 가운데, 국회가 헌법재판소에 제출한 탄핵소추의결서에 다수의 사실관계 오류가 있다는 지적이 나왔습니다.<br><br>해외 사례부터 재판 일정, 법률 조항과 헌법재판소 결정의 인용까지. 서울대 법학연구소 연구원인 이범준 전문위원이 탄핵소추의결서의 문제점을 짚고, 이번 탄핵심판을 헌법적 관점에서 살펴봅니다.<br><br>📰 더 자세한 내용을 기사로 확인하세요 : <span class="link_url">https://newstapa.org/article/gN1eI</span>]]></content>
     </entry>
 </feed>
