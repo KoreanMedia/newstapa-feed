@@ -4,9 +4,25 @@
         <title>뉴스타파 ─ 뉴스</title>
         <link>undefined</link>
         <description>undefined</description>
-        <lastBuildDate>Thu, 31 Dec 2026 02:18:58 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 10:18:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[[변화] 해경, '봉이 김선달' 업체 6곳 압수수색]]></title>
+            <link>http://newstapa.org/article/HN6YF</link>
+            <guid>http://newstapa.org/article/HN6YF</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[[변화] 해경, '봉이 김선달' 업체 6곳 압수수색]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/31151929-D8E9-1985-71C9-DZQGBU62T106BBA0CVQ7.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[[현장1열] 결혼식 대신 세 번의 장례식… 제주항공 참사 2년]]></title>
+            <link>http://newstapa.org/article/gBHrz</link>
+            <guid>http://newstapa.org/article/gBHrz</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[[현장1열] 결혼식 대신 세 번의 장례식… 제주항공 참사 2년]]></content:encoded>
+            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/31141251-6F63-877B-3E1C-HCJS8MHMTZ0EVB02AKWW.jpg" length="0" type="image/jpg"/>
+        </item>
         <item>
             <title><![CDATA[조희대 탄핵 반대 ‘청년 단체’ 25곳 전수 조사...계엄 옹호·리박스쿨 관련 단체도 참여]]></title>
             <link>http://newstapa.org/article/ht9oc</link>
@@ -118,22 +134,6 @@
             <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[국민의힘, 이태원 참사 특조위원에 '윤석열 대통령실 고위인사' 추천]]></content:encoded>
             <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/18112355-8D01-6DAB-3769-1R926WTOWQW08DO6YJ87.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[[주간 뉴스타파] 숙의란 이름의 원자력 전차, 질문도 근거도 없었다]]></title>
-            <link>http://newstapa.org/article/inpDH</link>
-            <guid>http://newstapa.org/article/inpDH</guid>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[[주간 뉴스타파] 숙의란 이름의 원자력 전차, 질문도 근거도 없었다]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/17174700-6B23-4E7D-4840-T6Z1T0NC62L6ABB3G1YS.jpg" length="0" type="image/jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[[현장에서] 미얀마에서 온 보라색 목도리, 그리고 30만 원]]></title>
-            <link>http://newstapa.org/article/RpQvi</link>
-            <guid>http://newstapa.org/article/RpQvi</guid>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[[현장에서] 미얀마에서 온 보라색 목도리, 그리고 30만 원]]></content:encoded>
-            <enclosure url="https://d1lawh9lju1xqd.cloudfront.net/2026/12/17164231-D19F-1678-A265-2UPK36IQ5QJ9QD2C1S3B.jpg" length="0" type="image/jpg"/>
         </item>
     </channel>
 </rss>
